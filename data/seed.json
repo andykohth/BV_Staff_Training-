@@ -1,0 +1,2039 @@
+{
+  "stores": {
+    "Singapore": [
+      {
+        "code": "SPP",
+        "name": "Parkway Parade"
+      },
+      {
+        "code": "SCW",
+        "name": "Causeway Point"
+      },
+      {
+        "code": "SNP",
+        "name": "North Point"
+      },
+      {
+        "code": "SNS",
+        "name": "Novena Square"
+      },
+      {
+        "code": "STM",
+        "name": "Tampines Mall"
+      },
+      {
+        "code": "SWG",
+        "name": "Westgate"
+      },
+      {
+        "code": "SWP",
+        "name": "Waterway Point"
+      },
+      {
+        "code": "SHQ",
+        "name": "Singapore HQ"
+      }
+    ],
+    "Malaysia": [
+      {
+        "code": "MTG",
+        "name": "The Gardens Mall"
+      },
+      {
+        "code": "M1U",
+        "name": "1 Utama"
+      },
+      {
+        "code": "MAP",
+        "name": "Ampang Point"
+      },
+      {
+        "code": "MSP",
+        "name": "Subang Parade"
+      },
+      {
+        "code": "MVC",
+        "name": "Sunway Velocity"
+      },
+      {
+        "code": "MHQ",
+        "name": "Malaysia HQ"
+      }
+    ]
+  },
+  "brands": [
+    {
+      "slug": "brunello-cucinelli",
+      "name": "Brunello Cucinelli",
+      "subtitle": "Italian Quiet Luxury & Humanistic Capitalism",
+      "availability": "Both SG & MY",
+      "stores": "SG: SPP (Parkway Parade) · MY: MTG (The Gardens Mall)",
+      "skus_summary": "51 unique SKUs (3 Both, 30 SG Only, 18 MY Only)",
+      "sg_rsp": "S$860 – S$1,390",
+      "my_rsp": "RM 2,610 – RM 4,590",
+      "slide_count": 25,
+      "slides": [
+        {
+          "index": 1,
+          "image": "slides/brunello-cucinelli/slide-01.webp",
+          "notes": "WELCOME — BRUNELLO CUCINELLI EYEWEAR INTERACTIVE STAFF TRAINING (BETTER VISION SG & MY)\n• Built for optical stylists & optometrists at SPP (Parkway Parade, Singapore) and MTG (The Gardens Mall, Malaysia).\n• Click 'START TRAINING →' in Presentation Mode to open the Interactive Jump Hub, or use the top navigation bar on any slide to jump between modules.\n• Complete 51-SKU visual roster (3 Both SG & MY, 30 SG Only, 18 MY Only) with 51/51 exact-colourway photos, 2 natively embedded offline MP4 films, and 3 interactive Tap-to-Reveal roleplay challenges.\n• supplier pricing are strictly excluded from all slides."
+        },
+        {
+          "index": 2,
+          "image": "slides/brunello-cucinelli/slide-02.webp",
+          "notes": "INTERACTIVE JUMP HUB — TRAINER FACILITATION GUIDE\n• Use this slide as your live table of contents in PowerPoint or Keynote Slide Show mode.\n• For a 15-minute morning huddle: start with 01 Heritage (Slide 3), 02 Craft & Macro (Slides 4–5), jump to 06 Roleplay (Slides 19–24), and end on the Live Certification Quiz (Slide 25).\n• For new-hire onboarding: walk through all 6 modules including the 2 embedded HD brand films (Slide 6) and the 51-SKU Visual Lookbook (Slides 9–17)."
+        },
+        {
+          "index": 3,
+          "image": "slides/brunello-cucinelli/slide-03.webp",
+          "notes": "LEONARDO BRAND HERITAGE & PHILOSOPHY — FULL TRAINER TALKING POINTS\n• Founded 1978: Brunello Cucinelli launched in 1978 with dyed cashmere — a noble fibre never previously dyed — crafted in the medieval hamlet of Solomeo, Umbria, Italy.\n• Solomeo 1391 Crest: The house emblem depicts the Griffin (guardianship & authority), the Castle Tower ('Castra'), and 1391 in Roman numerals ('AD MCCCXCI') — the year Solomeo Castle was first recorded.\n• Brand Values & Humanistic Capitalism: Three pillars — Italian craftsmanship & handwork skills, timeless elegance, and Humanistic Capitalism ('values that feel human': artisan dignity, sunlit workshops, heritage restoration).\n• Quiet Luxury & Icons: Timeless, understated 'quality without excess' where cashmere palettes replace loud logos. Loyal icons include Jennifer Lopez, Gwyneth Paltrow, and global executives.\n• EssilorLuxottica Partnership: Following a 2021 Oliver Peoples capsule, Cucinelli signed a 10-year EssilorLuxottica license in Nov 2022, uniting Solomeo design with Italian & Fukui, Japan manufacturing across 5 design families (Sartorial Sunset, Iconic Meridian, Intarsia Rays, Timeless Reflections, Aurora Ancestry)."
+        },
+        {
+          "index": 4,
+          "image": "slides/brunello-cucinelli/slide-04.webp",
+          "notes": "FIVE LEONARDO USPs — FULL FLOOR DEMO SCRIPTS\n01 ITALY & JAPAN: 100% Made in Italy or Fukui, Japan. Hypoallergenic featherlight titanium with lasered rims, double galvanic treatment, gold-plated & horn finishes. Floor Demo: Place the frame on the client's open palm first — let weightlessness speak before quoting price.\n02 BARBERINI® CRYSTAL & APERITIVO: Almost all sun styles feature Italian Barberini® crystal lenses plus lightly tinted indoor/outdoor Aperitivo hues. Floor Demo: Tilt sun lenses toward boutique light to show crystal clarity.\n03 BLUE-VIOLET PLANO: Even clear (plano) optical demo lenses include a built-in blue-violet light filter (400–455 nm) — instant value-add for screen-heavy professionals.\n04 50% ASIAN FIT: 100% universal fit design, with 50% of the Asian line engineered with dedicated Asian-fit nose pads (huge win for SG & MY bridges!). Floor Demo: Ask 'Try it on — how does it feel on your nose?'\n05 CUSTOM ACETATE: 100% custom-developed acetate colours exclusive to Brunello Cucinelli (plus 27% reclaimed acetate on select lines), precision-milled inside and out for cashmere-like depth, paired with Solomeo 1391 crest & custom hinges."
+        },
+        {
+          "index": 5,
+          "image": "slides/brunello-cucinelli/slide-05.webp",
+          "notes": "MACRO CRAFTSMANSHIP — TACTILE FLOOR CUES\n1. BC1006T (SG Only) — Lasered Triple Bridge: Modest triple titanium bridge with hand-applied enamel and precision-lasered Fukui titanium rims paired with soft 'aperitivo' tinted demo lenses. Cue: Run fingertip lightly across the smooth lasered brow bar.\n2. BC1011T (MY Only) — Fluted Rimless Titanium: FW25 hero style featuring ribbed gold titanium bridge engravings, custom titanium nose-pad arms, and sculpted cashmere-grey acetate temples. Cue: Show horizontal fluting on the bridge & temple end pieces.\n3. BC3016 (SG Only) — Engraved Core Wire: Japanese-milled ultra-fine acetate bevelled inside and out, gold Solomeo hinge pin, visible custom-engraved core wire along inner temple. Cue: Tilt inner arm toward boutique light to reveal the core wire.\n4. BC1014T (SG Only) — Titanium–Acetate Join: Featherlight Japanese titanium chassis and ribbed end piece interlocked with tortoiseshell acetate inner rims and gold inner-temple branding. Cue: Show the seamless metal-to-acetate rim join."
+        },
+        {
+          "index": 6,
+          "image": "slides/brunello-cucinelli/slide-06.webp",
+          "notes": "BRAND & ATELIER FILMS — PLAYBACK NOTES\n• Both official MP4 films are natively embedded inside this PowerPoint file (ppt/media/media1.mp4 & media2.mp4) for instant offline playback in PowerPoint & Keynote Slide Show mode.\n• Film 1 (0:35, 720p HD): FW25 Eyewear Collection 'The Secret Hour' (Brunello Cucinelli × EssilorLuxottica, shot in Budapest) — showcases the quiet-luxury mood of our stocked FW25 hero frames (BC1011T, BC3016, BC2024ST).\n• Film 2 (0:55, H.264): 'Me and My City — Solomeo, Umbria' — Brunello Cucinelli narrates his 30-year restoration of the 14th-century village and Humanistic Capitalism philosophy."
+        },
+        {
+          "index": 7,
+          "image": "slides/brunello-cucinelli/slide-07.webp",
+          "notes": "SG & MY STOCK MATRIX — VERIFIED BASIS & SNAPSHOT DATES\n• Singapore Snapshot: 12 Dec 2026 (11:07) — 33 unique SKUs / 33 pcs at SPP (Parkway Parade), 21 Optical + 12 Sun, RSP S$860–S$1,390.\n• Malaysia Snapshot: 30 Nov 2026 — 21 unique SKUs / 21 pcs at MTG (The Gardens Mall), 12 Optical + 9 Sun, RSP RM 2,610–RM 4,590.\n• Exact SKU Overlap (Both SG & MY): 3 SKUs (BC3002-1003-50, BC3012-1003-48, BC4006S-104032-50). Model-level overlap: 5 models (BC3002, BC3012, BC4006, BC4006S, BC4014S).\n• POS Cross-Check (SG 12–18 Dec; MY 1–18 Dec): 1 piece sold — BC3012-1003-48 at MTG on 17 Dec 2026 (ticket OR-MTG26000677, RSP RM 3,570, Net RM 3,213). Post-sale MY live stock is 20 pcs (53 pcs combined).\n• Policy: supplier pricing are strictly excluded. Always quote SGD in Singapore and RM in Malaysia."
+        },
+        {
+          "index": 8,
+          "image": "slides/brunello-cucinelli/slide-08.webp",
+          "notes": "CODE DECODER — POS SYSTEM MAPPING FOR SPP & MTG STAFF\n• Normalized format: BC + Series/Material + Colour/Lens + Eye Size (mm), e.g., BC1006T-5024-53.\n• POS Labels: Malaysia MTG POS prints 'BCLS-1004T-54-5002' (size before colour). Singapore SPP POS prints 'BC1006T 5024 53'.\n• Series Key: 10xxT = Titanium Optical (Fukui, Japan); 20xxST = Titanium Sunglasses (Fukui, Japan); 30xx / 30xxS = Artisanal Acetate Optical/Sun (Japan & Italy); 40xx / 40xxS = Classic Italian Acetate Optical/Sun."
+        },
+        {
+          "index": 9,
+          "image": "slides/brunello-cucinelli/slide-09.webp",
+          "notes": "LOOKBOOK SLIDE 9 — BOTH SG & MY (3 SHARED SKUs) — TRAINER SPECS & PITCHES:\n• BC3002-1003-50 (Optical Frame, Premium Acetate with satinized metal temple insert, Handmade in Japan): SG S$860 (SPP) | MY RM 2610 (MTG). Minimalist Sartorial Sunset silhouette with engraved Brunello Cucinelli metal insert on temples.\n• BC3012-1003-48 (Optical Frame, Premium Acetate, Handmade in Japan): SG S$1170 (SPP) | MY RM 3570 (MTG). Signature 'Miles' frame handmade in Japan with refined pin detailing; proven MY seller (sold 17 Dec at MTG).\n• BC4006S-104032-50 (Sunglasses, Premium Acetate, Handmade in Japan): SG S$990 (SPP) | MY RM 3280 (MTG). Sun companion to BC4006; compact 50mm balanced silhouette, shared flagship SKU across SG & MY."
+        },
+        {
+          "index": 10,
+          "image": "slides/brunello-cucinelli/slide-10.webp",
+          "notes": "SG Only · Titanium & Acetate Optical I — FULL SKU SPECS & TRAINER NOTES:\n• BC1006T-5024-53 | SG S$990 (SPP Parkway Parade) | 53mm | Japanese Titanium with acetate/horn temple accents (Made in Japan) — Intricate lasered rims, modest triple bridge with hand-applied enamel, sleek titanium temples with engraved logo.\n• BC1013T-5034-51 | SG S$990 (SPP Parkway Parade) | 51mm | Japanese Titanium (Made in Japan) — Refined matte/satin titanium finishes with custom BC-engraved nose pads; ultra-light executive wear.\n• BC1013T-5035-51 | SG S$990 (SPP Parkway Parade) | 51mm | Japanese Titanium (Made in Japan) — Refined matte/satin titanium finishes with custom BC-engraved nose pads; ultra-light executive wear.\n• BC1014T-5034-48 | SG S$1170 (SPP Parkway Parade) | 48mm | Japanese Titanium structure with matching Acetate inner rims & temples (Made in Japan) — Distinctive interplay between titanium chassis and acetate rims; refined small-to-medium fit.\n• BC3002-1007-50 | SG S$860 (SPP Parkway Parade) | 50mm | Premium Acetate with satinized metal temple insert (Handmade in Japan) — Minimalist Sartorial Sunset silhouette with engraved Brunello Cucinelli metal insert on temples.\n• BC3004-1006-53 | SG S$860 (SPP Parkway Parade) | 53mm | Laminated Multi-Layer Acetate (Italian / Japanese craftsmanship) — Custom hinges, bespoke core wire, and two-tone lamination for multidimensional depth."
+        },
+        {
+          "index": 11,
+          "image": "slides/brunello-cucinelli/slide-11.webp",
+          "notes": "SG Only · Artisanal Acetate Optical II — FULL SKU SPECS & TRAINER NOTES:\n• BC3010-1009-53 | SG S$950 (SPP Parkway Parade) | 53mm | Premium Acetate (Artisanal Acetate) — Clean rectangular acetate silhouette for confident everyday executive wear.\n• BC3011-1003-53 | SG S$860 (SPP Parkway Parade) | 53mm | Premium Acetate with metal temple insert (Handmade in Italy) — Subtle keyhole bridge, metal temple insert, and logo-engraved plaque with decorative screws.\n• BC3011-1005-53 | SG S$860 (SPP Parkway Parade) | 53mm | Premium Acetate with metal temple insert (Handmade in Italy) — Subtle keyhole bridge, metal temple insert, and logo-engraved plaque with decorative screws.\n• BC3013-1033-51 | SG S$990 (SPP Parkway Parade) | 51mm | Premium Acetate with monili-inspired accents (Handmade in Italy) — Softly contoured Italian acetate elevated with Brunello Cucinelli's signature monili jewelry detailing.\n• BC3013-1060-51 | SG S$990 (SPP Parkway Parade) | 51mm | Premium Acetate with monili-inspired accents (Handmade in Italy) — Softly contoured Italian acetate elevated with Brunello Cucinelli's signature monili jewelry detailing.\n• BC3015-1009-53 | SG S$860 (SPP Parkway Parade) | 53mm | Premium Acetate (Artisanal Acetate) — Understated acetate optical frame in signature cashmere-inspired tones."
+        },
+        {
+          "index": 12,
+          "image": "slides/brunello-cucinelli/slide-12.webp",
+          "notes": "SG Only · Artisanal Acetate Optical III — FULL SKU SPECS & TRAINER NOTES:\n• BC3016-1003-53 | SG S$1170 (SPP Parkway Parade) | 53mm | Ultra-fine Acetate milled in Japan (Made in Japan) — Meticulously milled inside and out in Japan; custom-engraved core wire, hinge pin & internal Solomeo plaque.\n• BC3016-1014-53 | SG S$1170 (SPP Parkway Parade) | 53mm | Ultra-fine Acetate milled in Japan (Made in Japan) — Meticulously milled inside and out in Japan; custom-engraved core wire, hinge pin & internal Solomeo plaque.\n• BC3019-1015-49 | SG S$860 (SPP Parkway Parade) | 49mm | Bi-layer Italian Acetate (Crafted in Italy) — Softly rounded panthos with keyhole bridge, slim temples, metal hinge insert & signature plaque.\n• BC3019-1041-49 | SG S$860 (SPP Parkway Parade) | 49mm | Bi-layer Italian Acetate (Crafted in Italy) — Softly rounded panthos with keyhole bridge, slim temples, metal hinge insert & signature plaque.\n• BC3019-1042-49 | SG S$860 (SPP Parkway Parade) | 49mm | Bi-layer Italian Acetate (Crafted in Italy) — Softly rounded panthos with keyhole bridge, slim temples, metal hinge insert & signature plaque.\n• BC4006-1001-50 | SG S$860 (SPP Parkway Parade) | 50mm | Premium Acetate (Handmade in Italy) — Versatile 50mm Italian acetate optical with classic keyhole bridge; stocked across both SG & MY in distinct hues."
+        },
+        {
+          "index": 13,
+          "image": "slides/brunello-cucinelli/slide-13.webp",
+          "notes": "SG Only · Keyhole Optical & Titanium Sun — FULL SKU SPECS & TRAINER NOTES:\n• BC4006-1017-50 | SG S$860 (SPP Parkway Parade) | 50mm | Premium Acetate (Handmade in Italy) — Versatile 50mm Italian acetate optical with classic keyhole bridge; stocked across both SG & MY in distinct hues.\n• BC2007ST-501932-56 | SG S$1390 (SPP Parkway Parade) | 56mm | Japanese Titanium (Made in Japan) — Wide 56mm Japanese titanium sun silhouette; lightweight all-day comfort with premium sun lenses.\n• BC2017ST-50391-56 | SG S$1090 (SPP Parkway Parade) | 56mm | Japanese Titanium (Made in Japan) — Precision-machined Japanese titanium sun frame with generous 56mm lens coverage.\n• BC2017ST-50409A-56 | SG S$1170 (SPP Parkway Parade) | 56mm | Japanese Titanium (Made in Japan) — Precision-machined Japanese titanium sun frame with generous 56mm lens coverage.\n• BC2019ST-5022R6-54 | SG S$1290 (SPP Parkway Parade) | 54mm | Japanese Titanium (Made in Japan) — Artisanal Japanese titanium sun frame with subtle Solomeo metalwork.\n• BC3016S-100353-53 | SG S$1390 (SPP Parkway Parade) | 53mm | Ultra-fine Acetate milled in Japan (Made in Japan) — Sun edition of the flagship Japanese-milled BC3016 ('Stanley J.'); substantial presence without loud logos."
+        },
+        {
+          "index": 14,
+          "image": "slides/brunello-cucinelli/slide-14.webp",
+          "notes": "SG Only · Artisanal Acetate Sunglasses — FULL SKU SPECS & TRAINER NOTES:\n• BC4003SM-1005N9-55 | SG S$1190 (SPP Parkway Parade) | 55mm | Premium Acetate (Made in Italy) — Structured rectangular 55mm acetate sunglass with crisp Italian tailoring.\n• BC4005S-101632-53 | SG S$1190 (SPP Parkway Parade) | 53mm | Layered Acetate sheets (Handmade in Japan) — Sartorial Sunset layered acetate with distinctive accents at upper rim corners and temple tips.\n• BC4011S-10053M-57 | SG S$1290 (SPP Parkway Parade) | 57mm | Premium Acetate (Made in Italy) — Generous 57mm pilot acetate sunglass offering broad sun protection with understated luxury.\n• BC4014S-100532-53 | SG S$990 (SPP Parkway Parade) | 53mm | Premium Acetate (Made in Italy) — Balanced 53mm Italian acetate sunglass stocked in distinct colourways across SG and MY.\n• BC4020S-1003P1-51 | SG S$1090 (SPP Parkway Parade) | 51mm | Premium Acetate (Made in Italy) — Soft 51mm oval Italian acetate sunglass with effortless Mediterranean elegance.\n• BC4027S-1056R5-53 | SG S$1390 (SPP Parkway Parade) | 53mm | Premium Acetate (Made in Italy) — Statement 'Demetra' acetate sunglass with elevated Italian craftsmanship."
+        },
+        {
+          "index": 15,
+          "image": "slides/brunello-cucinelli/slide-15.webp",
+          "notes": "MY Only · Titanium & Acetate Optical I — FULL SKU SPECS & TRAINER NOTES:\n• BC1004T-5002-54 | MY RM 3020 (MTG The Gardens Mall) | 54mm | Japanese Titanium (Made in Japan) — Ultra-lightweight Japanese titanium construction; refined Solomeo metalwork.\n• BC1004T-5017-54 | MY RM 3020 (MTG The Gardens Mall) | 54mm | Japanese Titanium (Made in Japan) — Ultra-lightweight Japanese titanium construction; refined Solomeo metalwork.\n• BC1011T-5002-57 | MY RM 3840 (MTG The Gardens Mall) | 57mm | Japanese Titanium & Acetate temples (Rimless/Frameless Barberini glass demo) (Made in Japan) — FW25 hero style; engraved titanium bridge, end pieces & temple tips paired with acetate temples.\n• BC3006-1005-51 | MY RM 3430 (MTG The Gardens Mall) | 51mm | Premium Acetate (Artisanal Acetate) — Refined acetate optical silhouette with signature Solomeo detailing.\n• BC3007-1003-49 | MY RM 3010 (MTG The Gardens Mall) | 49mm | Premium Acetate (Artisanal Acetate) — Refined 49mm acetate optical frame ideal for smaller-to-medium faces and higher prescriptions.\n• BC3014-1025-55 | MY RM 2610 (MTG The Gardens Mall) | 55mm | Premium Acetate (Artisanal Acetate) — Bold 55mm acetate pilot optical silhouette with refined bridge architecture."
+        },
+        {
+          "index": 16,
+          "image": "slides/brunello-cucinelli/slide-16.webp",
+          "notes": "MY Only · Acetate Optical II & Titanium Sun — FULL SKU SPECS & TRAINER NOTES:\n• BC3014-1046-55 | MY RM 2610 (MTG The Gardens Mall) | 55mm | Premium Acetate (Artisanal Acetate) — Bold 55mm acetate pilot optical silhouette with refined bridge architecture.\n• BC3023-1005-56 | MY RM 3300 (MTG The Gardens Mall) | 56mm | Premium Acetate with ribbed metal hinge accents (Handmade in Japan) — Gently curved brow, sculpted bridge, ribbed metal detailing near hinges, and tapered temples.\n• BC3024-1003-54 | MY RM 2880 (MTG The Gardens Mall) | 54mm | Premium Acetate with contrasting temple bands (Handmade in Italy) — Broad upper brow over softly curved lower rims; substantial temples with narrow metal divider bands.\n• BC4006-1042-50 | MY RM 2610 (MTG The Gardens Mall) | 50mm | Premium Acetate (Handmade in Italy) — Versatile 50mm Italian acetate optical with classic keyhole bridge; stocked across both SG & MY in distinct hues.\n• BC2004ST-500256-52 | MY RM 4260 (MTG The Gardens Mall) | 52mm | Japanese Titanium (Made in Japan) — Featherlight Japanese titanium pantos sunglass with Barberini crystal lenses.\n• BC2005ST-500256-55 | MY RM 4260 (MTG The Gardens Mall) | 55mm | Japanese Titanium (Made in Japan) — Japanese titanium sun frame with refined Solomeo bridge detailing and Barberini crystal lenses."
+        },
+        {
+          "index": 17,
+          "image": "slides/brunello-cucinelli/slide-17.webp",
+          "notes": "MY Only · Titanium & Artisanal Acetate Sun — FULL SKU SPECS & TRAINER NOTES:\n• BC2024ST-50228H-58 | MY RM 4590 (MTG The Gardens Mall) | 58mm | Japanese Titanium (Made in Japan) — New-season wide 58mm Japanese titanium sun frame with signature lightweight balance.\n• BC4001S-1003SG-54 | MY RM 3930 (MTG The Gardens Mall) | 54mm | Premium Acetate (Made in Italy / Japan) — Timeless Cucinelli acetate sun silhouette with subtle Solomeo branding and high-clarity sun lenses.\n• BC4006S-1020B2-50 | MY RM 3280 (MTG The Gardens Mall) | 50mm | Premium Acetate (Handmade in Japan) — Sun companion to BC4006; compact 50mm balanced silhouette, shared flagship SKU across SG & MY.\n• BC4014S-1004P2-53 | MY RM 3600 (MTG The Gardens Mall) | 53mm | Premium Acetate (Made in Italy) — Balanced 53mm Italian acetate sunglass stocked in distinct colourways across SG and MY.\n• BC4018S-104456-50 | MY RM 4590 (MTG The Gardens Mall) | 50mm | Premium Acetate (Made in Italy) — Compact 50mm sculpted rectangular Italian acetate sunglass.\n• BC4033S-105656-54 | MY RM 3600 (MTG The Gardens Mall) | 54mm | Premium Acetate (Made in Italy) — Refined 54mm rectangular Italian acetate sunglass with clean proportions."
+        },
+        {
+          "index": 18,
+          "image": "slides/brunello-cucinelli/slide-18.webp",
+          "notes": "OFFICIAL LEONARDO CONVERSATION GUIDE — FULL 25-SECOND SELLING FLOW\n• Step 01 — Anchor the Style (5s): Hand them one frame first — let them feel it. Say: 'It's refined — no excess, just quality.'\n• Step 02 — Highlight One Crafted Detail (5s): Point to the custom hinge, temple construction, temple tip, or double galvanic finish. Say: 'Look close — that's where you see the difference.'\n• Step 03 — Showcase Finest Materials (5s): Pick the 2 most relevant points — custom BC acetate colours, lightweight hypoallergenic Fukui titanium, or Barberini® crystal sun lenses.\n• Step 04 — Make It Personal (10s): Ask: 'When will you wear it most — workdays, weekends, or travel?' Pause, listen, then curate for those exact moments.\n• Golden Rule: Show, don't explain. Never lecture on price before the client has touched and tried the frame."
+        },
+        {
+          "index": 19,
+          "image": "slides/brunello-cucinelli/slide-19.webp",
+          "notes": "ROLEPLAY CHALLENGE 1 — FACILITATION GUIDE\n• Ask the team to vote A, B, or C before clicking 'REVEAL WINNING LEONARDO RESPONSE →'.\n• Correct answer: B. Never discount first or abandon quiet luxury — show, don't explain!"
+        },
+        {
+          "index": 20,
+          "image": "slides/brunello-cucinelli/slide-20.webp",
+          "notes": "LEONARDO OBJECTION SCRIPT — 'TOO SIMPLE / TOO EXPENSIVE'\n• Leonardo Conversation Guide: 'Its character is in the subtle details — custom hinges, milled acetate, double galvanic treatment, and Fukui titanium built for years of wear.'\n• Exclusivity close: Remind the client we hold strictly 1 piece per SKU at SPP & MTG, and pair it with the ideal Better Vision lens package instead of discounting."
+        },
+        {
+          "index": 21,
+          "image": "slides/brunello-cucinelli/slide-21.webp",
+          "notes": "ROLEPLAY CHALLENGE 2 — FACILITATION GUIDE\n• Common SG & MY customer objection: European luxury frames sliding down lower nose bridges.\n• Click 'REVEAL ASIAN-FIT & LENS ADVANTAGE →' to show the 3 key Leonardo facts."
+        },
+        {
+          "index": 22,
+          "image": "slides/brunello-cucinelli/slide-22.webp",
+          "notes": "LEONARDO FIT & LENS PAIRING TALKING POINTS\n• 100% Universal Fit design across the collection, with 50% of the Asian line specifically equipped with dedicated Asian-fit nose pads (ideal for SPP & MTG clients).\n• Lens Upgrades: Almost all sun styles use Italian Barberini® crystal lenses; even clear plano optical lenses include a blue-violet light filter (400–455 nm).\n• Aperitivo Concept: Lightly tinted lenses designed for seamless indoor-to-outdoor wear — ideal for dining, travel, and afternoon sun."
+        },
+        {
+          "index": 23,
+          "image": "slides/brunello-cucinelli/slide-23.webp",
+          "notes": "ROLEPLAY CHALLENGE 3 — SPOT THE CRAFTSMANSHIP\n• Have staff identify the Solomeo Crest and its historical year before clicking 'REVEAL ANSWER →'.\n• Correct answer: B — Solomeo Crest · 1391 (AD MCCCXCI)."
+        },
+        {
+          "index": 24,
+          "image": "slides/brunello-cucinelli/slide-24.webp",
+          "notes": "SOLOMEO CREST — STORYTELLING MOMENT ON THE FLOOR\n• The house emblem combines the Griffin (guardianship & authority), the medieval Castle Tower ('Castra'), and 1391 in Roman numerals ('AD MCCCXCI'), marking the first historical mention of Solomeo Castle in Umbria.\n• Pointing this out on an inner temple tip takes 5 seconds and immediately elevates the frame from 'simple' to museum-grade Italian heritage."
+        },
+        {
+          "index": 25,
+          "image": "slides/brunello-cucinelli/slide-25.webp",
+          "notes": "MANDATORY ELECTRONIC STAFF CERTIFICATION\n• Who: All SPP (Parkway Parade, Singapore) and MTG (The Gardens Mall, Malaysia) optical stylists & optometrists.\n• Pass Mark: 80% minimum score within 7 days of briefing.\n• Live Assessment URL: https://cursor.com/canvas/store-cc430463-7f9a-4ef9-bd21-9805511f0d6f/8bc41328-c41d-4e2b-8fe6-e7b15d148da3\n• Coverage: Solomeo 1391 heritage, 5 USPs, macro cues, Leonardo 25-second selling ritual, 50% Asian-fit & Aperitivo guide, code decoding, SG vs MY stock, and objection handling."
+        }
+      ],
+      "videos": [
+        "brunello-cucinelli_video_1.mp4",
+        "brunello-cucinelli_video_2.mp4"
+      ],
+      "pass_mark": 10,
+      "quiz": [
+        {
+          "section": "Brand heritage",
+          "q": "Where and when did Brunello Cucinelli found his house?",
+          "options": [
+            "Milan, 1968",
+            "Solomeo, a medieval hamlet in Umbria, Italy, in 1978",
+            "Fukui, Japan, in 1985",
+            "Florence, Italy, in 1991"
+          ],
+          "answer": 1,
+          "why": "Brunello Cucinelli founded his house in 1978 in Solomeo, near Perugia in Umbria, and became known as the 'King of Cashmere'."
+        },
+        {
+          "section": "Brand heritage",
+          "q": "Which statement about the brand and its eyewear is correct?",
+          "options": [
+            "It is a sportswear brand known for large, visible logos",
+            "It makes eyewear on its own, with no licensing partner, only in China",
+            "It is known for Humanistic Capitalism and 'gentle', quiet luxury with no loud logos; the eyewear is made with EssilorLuxottica, with craftsmanship in Italy and Japan",
+            "Humanistic Capitalism means every frame is sold as a giveaway"
+          ],
+          "answer": 2,
+          "why": "Cucinelli is a pioneer of Humanistic Capitalism and 'gentle luxury'. After a 10-year licensing agreement with EssilorLuxottica in November 2022, the namesake eyewear launched in March 2024; titanium is made in Japan and acetate is crafted in Italy and Japan."
+        },
+        {
+          "section": "USPs & materials",
+          "q": "What do the model codes BC10xxT / BC20xxST and BC30xx / BC40xx tell you?",
+          "options": [
+            "BC10xxT and BC20xxST are acetate; BC30xx and BC40xx are titanium",
+            "The letters T and ST show the lens size",
+            "BC20xxST means a contact lens",
+            "BC10xxT is Japanese titanium optical and BC20xxST is Japanese titanium sun; BC30xx and BC40xx are acetate optical and sun styles, crafted in Italy and Japan"
+          ],
+          "answer": 3,
+          "why": "Japanese titanium (light, hypoallergenic, made in Fukui) covers BC10xxT optical and BC20xxST sun. BC30xx and BC40xx are premium acetate styles, including Italian acetate on many models."
+        },
+        {
+          "section": "USPs & materials",
+          "q": "A client sees no big logo and asks what makes the frame special. Which details can you point to?",
+          "options": [
+            "A large logo printed across the front",
+            "Nothing: the frames are unbranded",
+            "The Solomeo crest and inscription on select frames, custom hinge pins inspired by the family crest, and subtle temple details such as engraved metal inserts or monili-inspired accents",
+            "A bright neon temple tip on every style"
+          ],
+          "answer": 2,
+          "why": "Quiet luxury shows in the details: select frames carry the 'Solomei AD MCCCXCI' inscription, crest-inspired hinge pins, engraved temple inserts and monili-inspired accents (for example BC3013)."
+        },
+        {
+          "section": "Decoding SKU codes",
+          "q": "How do you read the code BC1013T-5034-51?",
+          "options": [
+            "Titanium optical model BC1013T, colour 5034 (matte chocolate), lens size 51 mm; Singapore only, at SPP",
+            "Acetate sunglasses, colour 51, lens size 5034",
+            "Titanium sunglasses, Malaysia only",
+            "A contact lens stocked in both countries"
+          ],
+          "answer": 0,
+          "why": "BC1013T is a Japanese titanium optical rectangle. 5034 is the colour code (Cioccolato Opaco, matte chocolate) and 51 is the lens size in mm. It is stocked only at SPP (S$990)."
+        },
+        {
+          "section": "Decoding SKU codes",
+          "q": "Which reading of BC2007ST and BC3012-1003-48 is correct?",
+          "options": [
+            "BC2007ST is an acetate optical frame; BC3012 is titanium sunglasses",
+            "Both codes are contact lenses",
+            "BC2007ST is a Japanese titanium sunglasses model; BC3012-1003-48 is an acetate optical frame ('Miles'), colour 1003 (black), lens size 48 mm",
+            "The last number in a code is always the colour, never the lens size"
+          ],
+          "answer": 2,
+          "why": "ST marks titanium sun (BC2007ST-501932-56 is a 56 mm navigator sun at SPP). BC3012-1003-48 is the compact rectangular acetate 'Miles' optical, black, 48 mm, and was stocked in both countries."
+        },
+        {
+          "section": "Inventory & availability",
+          "q": "Which stores hold Brunello Cucinelli, and which SKUs were stocked in both countries (same model, colour and size) on the stock snapshot?",
+          "options": [
+            "Every Better Vision store holds the full range",
+            "Only MTG holds the brand, and no SKU is shared",
+            "SPP and MTG; the shared SKUs are BC1013T-5034-51, BC2007ST-501932-56 and BC1004T-5002-54",
+            "SPP (Parkway Parade, Singapore) and MTG (The Gardens Mall, Malaysia); the three shared SKUs are BC3002-1003-50, BC3012-1003-48 and BC4006S-104032-50"
+          ],
+          "answer": 3,
+          "why": "Of 51 unique SKUs, 3 are in both SPP and MTG, 30 are Singapore only (SPP) and 18 are Malaysia only (MTG). Some models, such as BC4006 and BC4014S, appear in both countries but in different colours."
+        },
+        {
+          "section": "Inventory & availability",
+          "q": "What is the scarcity rule, and what happened on 17 Dec 2026?",
+          "options": [
+            "Each stocked SKU is held as a single piece at its flagship store. On 17 Dec 2026 MTG sold its piece of BC3012-1003-48, leaving Malaysia with 20 pieces; Singapore still holds its piece at SPP",
+            "Every SKU is held in boxes of 12, and nothing sold in December",
+            "The 17 Dec sale was in Singapore, of BC1013T-5034-51",
+            "There is always a spare piece in the back room"
+          ],
+          "answer": 0,
+          "why": "The snapshot held 54 pieces across 51 SKUs, one piece per SKU per country. MTG sold 1 pc of BC3012-1003-48 on 17 Dec 2026 (ticket OR-MTG26000677), so live stock is 33 pcs in SG and 20 pcs in MY."
+        },
+        {
+          "section": "Pricing & consultation",
+          "q": "What are the recommended retail price ranges for Brunello Cucinelli?",
+          "options": [
+            "Singapore S$860 to S$1,390; Malaysia RM 2,610 to RM 4,590",
+            "Both countries S$860 to S$1,390",
+            "Singapore RM 2,610 to RM 4,590; Malaysia S$860 to S$1,390",
+            "One combined price of S$860 plus RM 2,610"
+          ],
+          "answer": 0,
+          "why": "SG RSP runs S$860 to S$1,390 (SPP) and MY RSP runs RM 2,610 to RM 4,590 (MTG). Always quote the price for your own country and keep SGD and RM separate."
+        },
+        {
+          "section": "Pricing & consultation",
+          "q": "What is the best way to present a Brunello Cucinelli frame on the floor?",
+          "options": [
+            "Leave it in the case and open with a discount",
+            "Tell the client all lenses are the same, so lens choice does not matter",
+            "Quote the price first and keep the frame in its case",
+            "Hand the frame to the client so they feel the light weight and the hinge, then recommend lenses that suit how they will wear it (for example premium sun lenses on a sun model)"
+          ],
+          "answer": 3,
+          "why": "The value is tactile. A sensory hand-off lets the client feel the lightness and finish, and a well-matched lens completes the premium experience."
+        },
+        {
+          "section": "Objections & closing",
+          "q": "Client: \"There's no big logo. Why would I pay this much?\" What is the best response?",
+          "options": [
+            "Agree it is unbranded and suggest a cheaper logo brand straight away",
+            "Say the logo is hidden inside the lens",
+            "Explain that quiet luxury is the point: the value is in the materials, the Solomeo details and how the frame feels, not a visible logo, and invite them to hold it",
+            "Offer to return it to the supplier if they dislike it"
+          ],
+          "answer": 2,
+          "why": "The brand deliberately avoids loud logos. Reframe the objection around craftsmanship and let the client feel the frame."
+        },
+        {
+          "section": "Objections & closing",
+          "q": "Client: \"I've never heard of this brand.\" What is the best way to close?",
+          "options": [
+            "Say the brand is little known, so they should wait for a sale",
+            "Invent a celebrity endorsement",
+            "Say there are unlimited pieces in the back room",
+            "Share the short heritage (founded in Solomeo in 1978, known for cashmere and quiet luxury, eyewear with EssilorLuxottica), then mention that this colour and size is a single piece in the store"
+          ],
+          "answer": 3,
+          "why": "A short, true heritage story builds confidence, and the one-piece-per-SKU scarcity gives the client a genuine reason to decide."
+        }
+      ]
+    },
+    {
+      "slug": "mykita",
+      "name": "MYKITA",
+      "subtitle": "Berlin HAUS Precision & Screwless Spiral Hinge",
+      "availability": "Both SG & MY",
+      "stores": "SG: SPP, SWG, STM · MY: MTG (The Gardens Mall)",
+      "skus_summary": "73 unique SKUs (12 Both, 44 SG Only, 17 MY Only)",
+      "sg_rsp": "S$680 – S$1,190",
+      "my_rsp": "RM 2,190 – RM 3,690",
+      "slide_count": 28,
+      "slides": [
+        {
+          "index": 1,
+          "image": "slides/mykita/slide-01.webp",
+          "notes": "Welcome to the MYKITA Eyewear Interactive Staff Training for Better Vision Singapore & Malaysia (Dec 2026). Click 'ENTER INTERACTIVE HUB' or use the persistent top navigation bar on any slide to jump directly to Heritage, Craftsmanship, the offline Berlin HAUS film, SG & MY Stock, the 73-SKU Lookbook, or Interactive Roleplay Challenges. Reminder: SGD and RM are always quoted separately; supplier pricing are strictly excluded."
+        },
+        {
+          "index": 2,
+          "image": "slides/mykita/slide-02.webp",
+          "notes": "Interactive Jump Hub: In PowerPoint Slideshow mode, click any of the 6 tiles to jump straight to that module. Every content slide also features a persistent clickable top navigation bar to move effortlessly between sections during store huddles."
+        },
+        {
+          "index": 3,
+          "image": "slides/mykita/slide-03.webp",
+          "notes": "FULL BRAND HERITAGE SCRIPT: Founded in Berlin in 2003 (named after its first premises, a former kindergarten or 'Kita'), MYKITA takes an industrial-design approach to eyewear where function defines form. In 2003 it debuted the patented screwless spiral hinge in surgical stainless steel. In 2011 it pioneered MYLON® (3D-printed polyamide via Selective Laser Sintering). In 2014 it moved into MYKITA HAUS on Köpenicker Straße 20 in Berlin-Kreuzberg, uniting design, prototyping, ~40 hand-assembly steps, and QC under one roof. MYKITA sources ~98% recycled Swedish spring steel exclusively from Alleima and returns offcuts in a closed-loop system. Collaborations with RIMOWA, Leica, and Maison Margiela cement its global quiet-luxury stature."
+        },
+        {
+          "index": 4,
+          "image": "slides/mykita/slide-04.webp",
+          "notes": "5 CORE SELLING USPs (DETAILED): 1. Patented Screwless Spiral Hinge — folded directly from steel; zero screws to back out, pops apart safely under severe impact and clips straight back. 2. Surgical Swedish Spring Steel (~0.5mm, ~98% recycled Alleima steel) — tensile strength at featherlight weight. 3. 3D-Printed MYLON® polyamide (SLS) & LITE ACETATE Renew inner rings — bold depth without heavy acetate pressure. 4. Medical-grade silicone nose pads & temple tips — prevent slipping in humid SG/MY weather and allow millimetre-precise optician adjustment. 5. Zeiss sun lenses on MYKITA sunglasses — 100% UV protection and inner anti-reflective coating."
+        },
+        {
+          "index": 5,
+          "image": "slides/mykita/slide-05.webp",
+          "notes": "MIRROR MACRO WALKTHROUGH: Show clients these four physical details up close: (1) Open coiled spiral hinge on SATU-653 / CILIAN-056 — zero screws, zero solder. (2) Razor-clean 3mm LITE stainless steel sheet on NIKEN-051 — featherweight tensile strength. (3) Medical-grade soft silicone nose pads & temple tips on LORENZO-465 — zero red bridge marks, stays locked in Singapore & Malaysia humidity. (4) 3D-printed MYLON® (YUCCA MH80) and Acetate Renew inner rings (SATU, KENTON) — bold rim definition without heavy acetate drag."
+        },
+        {
+          "index": 6,
+          "image": "slides/mykita/slide-06.webp",
+          "notes": "EMBEDDED VIDEO BRIEFING: Click the 16:9 workshop frame in PowerPoint Slideshow mode to play the official 2:04 MYKITA HAUS Berlin Stainless Steel film completely offline. Highlight to staff how every frame starts as a flat sheet of ~98% recycled Swedish spring steel from Alleima, is laser-etched, hand-folded into the screwless spiral hinge, and PVD/hand-lacquered to withstand tropical sweat and humidity."
+        },
+        {
+          "index": 7,
+          "image": "slides/mykita/slide-07.webp",
+          "notes": "SKU CODE & COLLECTION GUIDE: Both SG ('MYKF<MODEL>-<COL>') and MY ('MKT-<MODEL>-<ABBR><COL>') end in MYKITA's exact 3-digit Berlin colour code, allowing instant cross-country matching. SG stocks 100% optical frames (S$700–S$860); MY stocks 24 optical + 5 sunglasses (RM 2,500–RM 3,270). Collections: NO1 (founding steel), LITE (3mm slender temples), LITE ACETATE (Acetate Renew inner rings — best for high Rx), DECADES (contemporary classics), LESSRIM (ultra-fine rims), and MYLON® (3D-printed SLS polyamide on YUCCA MH80)."
+        },
+        {
+          "index": 8,
+          "image": "slides/mykita/slide-08.webp",
+          "notes": "GROUP INVENTORY & POS RECONCILIATION: Snapshot totals are 56 SKUs / 57 pcs in SG (SPP 28, SWG 28, STM 1; 12 Dec 2026) and 29 SKUs / 29 pcs in MY (MTG The Gardens Mall: 24 optical + 5 sun; 30 Nov 2026). Overlap: 12 shared Both SG & MY SKUs, 44 SG Only, 17 MY Only = 73 unique SKUs across 46 models. Live Dec 13–19 POS sales: OR-SWG26002658 (STUART-514, 14 Dec, RSP S$780, Net S$630), OR-SPP26001019 (CAT-283, 17 Dec, RSP S$810, Net S$810), OR-SPP26001020 (HARRISON-515, 18 Dec, RSP S$780, Net S$780), OR-MTG26000679 (AVERY-223, 18 Dec, RSP RM 2,660, Net RM 2,128). SGD and RM are never added together; supplier pricing are strictly excluded."
+        },
+        {
+          "index": 9,
+          "image": "slides/mykita/slide-09.webp",
+          "notes": "Visual Lookbook Slide 9 (Shared Flagships: CILIAN to LORENZO): CILIAN-056, DORIAN-515, HENNING-560, JELVA-556, JUSTUS-766, LORENZO-084. Emphasize Berlin stainless steel weightlessness, screwless spiral hinge, and 1-piece-per-store scarcity. Verify live POS stock on any Dec-flagged SKU before quoting."
+        },
+        {
+          "index": 10,
+          "image": "slides/mykita/slide-10.webp",
+          "notes": "Visual Lookbook Slide 10 (Shared Flagships: LORENZO to YNGVE): LORENZO-465, SATU-653, SATU-899, STUART-514, WATERS-255, YNGVE-285. Emphasize Berlin stainless steel weightlessness, screwless spiral hinge, and 1-piece-per-store scarcity. Verify live POS stock on any Dec-flagged SKU before quoting."
+        },
+        {
+          "index": 11,
+          "image": "slides/mykita/slide-11.webp",
+          "notes": "Visual Lookbook Slide 11 (SG Exclusive Optical: AIDEN to CAT): AIDEN-002, ALLEN-084, ARVO-091, ARVO-151, ARVO-167, CAT-283. Emphasize Berlin stainless steel weightlessness, screwless spiral hinge, and 1-piece-per-store scarcity. Verify live POS stock on any Dec-flagged SKU before quoting."
+        },
+        {
+          "index": 12,
+          "image": "slides/mykita/slide-12.webp",
+          "notes": "Visual Lookbook Slide 12 (SG Exclusive Optical: CAT to EERO): CAT-291, CILIAN-512, EDE-013, EDISON-465, EERO-091, EERO-151. Emphasize Berlin stainless steel weightlessness, screwless spiral hinge, and 1-piece-per-store scarcity. Verify live POS stock on any Dec-flagged SKU before quoting."
+        },
+        {
+          "index": 13,
+          "image": "slides/mykita/slide-13.webp",
+          "notes": "Visual Lookbook Slide 13 (SG Exclusive Optical: EERO to GERHARD): ERRKI-091, GARLAND-255, GERHARD-052, GERHARD-091, GERHARD-557, HARRISON-515. Emphasize Berlin stainless steel weightlessness, screwless spiral hinge, and 1-piece-per-store scarcity. Verify live POS stock on any Dec-flagged SKU before quoting."
+        },
+        {
+          "index": 14,
+          "image": "slides/mykita/slide-14.webp",
+          "notes": "Visual Lookbook Slide 14 (SG Exclusive Optical: GERHARD to HOLLIS): HOLLIS-283, HOLLIS-289, HOLLIS-573, IDRIS-465, IMBA-167, JADA-653. Emphasize Berlin stainless steel weightlessness, screwless spiral hinge, and 1-piece-per-store scarcity. Verify live POS stock on any Dec-flagged SKU before quoting."
+        },
+        {
+          "index": 15,
+          "image": "slides/mykita/slide-15.webp",
+          "notes": "Visual Lookbook Slide 15 (SG Exclusive Optical: HOLLIS to KENTON): JADA-830, JES-435, KENTON-712, LAURI-766, NEVILLE-625, NIKEN-051. Emphasize Berlin stainless steel weightlessness, screwless spiral hinge, and 1-piece-per-store scarcity. Verify live POS stock on any Dec-flagged SKU before quoting."
+        },
+        {
+          "index": 16,
+          "image": "slides/mykita/slide-16.webp",
+          "notes": "Visual Lookbook Slide 16 (SG Exclusive Optical: LAURI to SATU): NIKEN-291, REEVES-712, REEVES-713, SATU-726, STEEN-167, STUART-512. Emphasize Berlin stainless steel weightlessness, screwless spiral hinge, and 1-piece-per-store scarcity. Verify live POS stock on any Dec-flagged SKU before quoting."
+        },
+        {
+          "index": 17,
+          "image": "slides/mykita/slide-17.webp",
+          "notes": "Visual Lookbook Slide 17 (SG Exclusive Optical: TOBI to VEN): TOBI-606, VAASA-514, VEN-719, VEN-766."
+        },
+        {
+          "index": 18,
+          "image": "slides/mykita/slide-18.webp",
+          "notes": "Visual Lookbook Slide 18 (SG Exclusive Optical: WALKER to XANDER): WALKER-712, WALKER-904, XANDER-056, XANDER-391."
+        },
+        {
+          "index": 19,
+          "image": "slides/mykita/slide-19.webp",
+          "notes": "Visual Lookbook Slide 19 (MTG Exclusive Optical: ARVIN to EDISON): ARVIN-271, CAVENPLUS-876, DARCY-431, EDE-051, EDISON-560, IMBA-291. Emphasize Berlin stainless steel weightlessness, screwless spiral hinge, and 1-piece-per-store scarcity. Verify live POS stock on any Dec-flagged SKU before quoting."
+        },
+        {
+          "index": 20,
+          "image": "slides/mykita/slide-20.webp",
+          "notes": "Visual Lookbook Slide 20 (MTG Exclusive Optical: IMBA to YNGVE): IMBA-557, JALO-514, KENTON-713, STEEN-330, WALKER-377, YNGVE-262. Emphasize Berlin stainless steel weightlessness, screwless spiral hinge, and 1-piece-per-store scarcity. Verify live POS stock on any Dec-flagged SKU before quoting."
+        },
+        {
+          "index": 21,
+          "image": "slides/mykita/slide-21.webp",
+          "notes": "Visual Lookbook Slide 21 (MTG Exclusive Sunglasses (5 SKUs · Zeiss)): AVERY-223, REVA-319, SANTERI-013, WIM-013, YUCCAMH80-777. Emphasize Berlin stainless steel weightlessness, screwless spiral hinge, and 1-piece-per-store scarcity. Verify live POS stock on any Dec-flagged SKU before quoting."
+        },
+        {
+          "index": 22,
+          "image": "slides/mykita/slide-22.webp",
+          "notes": "ROLEPLAY CHALLENGE 01 / 03: Pause the store huddle and invite a stylist to answer this live customer objection before clicking 'REVEAL WINNING LINE'."
+        },
+        {
+          "index": 23,
+          "image": "slides/mykita/slide-23.webp",
+          "notes": "FULL OBJECTION SCRIPT 1: Explain that MYKITA uses surgical-grade ~98% recycled Swedish spring steel from Alleima, engineered for elastic memory rather than rigid brittleness. Unlike conventional welded hinges that snap permanently, the patented screwless spiral hinge detaches safely under severe force and re-clips in seconds."
+        },
+        {
+          "index": 24,
+          "image": "slides/mykita/slide-24.webp",
+          "notes": "ROLEPLAY CHALLENGE 02 / 03: Pause the store huddle and invite a stylist to answer this live customer objection before clicking 'REVEAL WINNING LINE'."
+        },
+        {
+          "index": 25,
+          "image": "slides/mykita/slide-25.webp",
+          "notes": "FULL OBJECTION SCRIPT 2: Standard heavy metal frames slide forward in Singapore & Malaysia's tropical humidity. MYKITA's ultra-light chassis eliminates nose-heavy gravity, while medical-grade soft silicone nose pads and temple tips grip gently without leaving marks. Our opticians adjust the malleable steel arms to the exact millimetre."
+        },
+        {
+          "index": 26,
+          "image": "slides/mykita/slide-26.webp",
+          "notes": "ROLEPLAY CHALLENGE 03 / 03: Pause the store huddle and invite a stylist to answer this live customer objection before clicking 'REVEAL WINNING LINE'."
+        },
+        {
+          "index": 27,
+          "image": "slides/mykita/slide-27.webp",
+          "notes": "FULL OBJECTION SCRIPT 3: For high-prescription clients, immediately pull LITE ACETATE models (SATU, KENTON, JADA, VEN, JUSTUS). The ISCC PLUS certified Acetate Renew inner rim conceals lens edge thickness cleanly while the surgical stainless steel outer chassis keeps total weight featherlight."
+        },
+        {
+          "index": 28,
+          "image": "slides/mykita/slide-28.webp",
+          "notes": "CLOSING & QUIZ LAUNCH: Follow the 4-step mirror ritual on every consultation: (1) Palm test for 0.5mm Swedish steel lightness, (2) Spiral hinge visual demo, (3) Medical-grade silicone humidity grip + custom optician bridge fit, (4) Genuine 1-piece-per-SKU Berlin scarcity. Direct all SPP, SWG, STM, and MTG stylists to complete the 12-question MYKITA Certification Quiz (pass mark 10/12)."
+        }
+      ],
+      "videos": [
+        "mykita_video_1.mp4"
+      ],
+      "pass_mark": 10,
+      "quiz": [
+        {
+          "section": "Brand Heritage",
+          "q": "Where and in what year was MYKITA founded, and what is its flagship Berlin manufactory called?",
+          "options": [
+            "Milan in 1978 — Casa MYKITA",
+            "Berlin in 2003 — MYKITA HAUS (Kreuzberg)",
+            "Tokyo in 2008 — MYKITA Studio",
+            "Munich in 1995 — MYKITA Werk"
+          ],
+          "answer": 1,
+          "why": "MYKITA was founded in Berlin in 2003 (named after its first premises, a former kindergarten or 'Kita') and handcrafts every frame under one roof at MYKITA HAUS on Köpenicker Straße 20 in Berlin-Kreuzberg."
+        },
+        {
+          "section": "Core Engineering & USP",
+          "q": "What is MYKITA's patented mechanical signature that eliminates loose temple screws and soldered joints?",
+          "options": [
+            "Spring-loaded titanium barrel hinge",
+            "Magnetic snap-lock hinge",
+            "Patented screwless spiral hinge folded directly from stainless steel",
+            "Five-barrel riveted acetate hinge"
+          ],
+          "answer": 2,
+          "why": "MYKITA's iconic screwless spiral hinge is folded directly from surgical-grade Swedish spring steel — it never loosens, pops apart safely under extreme impact, and clips straight back together."
+        },
+        {
+          "section": "Materials & Sustainability",
+          "q": "Approximately how much recycled content is in the Swedish spring steel (from Alleima) used across MYKITA's stainless steel collections?",
+          "options": [
+            "About 25% recycled steel",
+            "About 50% recycled steel",
+            "About 98% recycled spring steel in a closed-loop system",
+            "0% — virgin mined titanium only"
+          ],
+          "answer": 2,
+          "why": "MYKITA sources ~98% recycled Swedish spring steel exclusively from Alleima and returns production offcuts from MYKITA HAUS for closed-loop recycling."
+        },
+        {
+          "section": "Collections & Materials",
+          "q": "What is MYLON®, featured on Malaysia's exclusive YUCCA MH80-777 sunglasses?",
+          "options": [
+            "Hand-carved buffalo horn from Germany",
+            "Proprietary 3D-printed polyamide made via Selective Laser Sintering (SLS)",
+            "Gold-plated rolled brass",
+            "Standard injection-moulded nylon"
+          ],
+          "answer": 1,
+          "why": "Introduced in 2011, MYLON® is MYKITA's proprietary 3D-printed polyamide created by Selective Laser Sintering — delivering exceptional lightness, water resistance, and thermal adjustability."
+        },
+        {
+          "section": "Singapore Store Allocation",
+          "q": "Based on the 12 Dec 2026 Singapore inventory snapshot (56 unique SKUs / 57 pcs), which Better Vision SG stores stock MYKITA?",
+          "options": [
+            "SPP (Parkway Parade) only",
+            "SPP (28 pcs), SWG (Westgate, 28 pcs), and STM (Tampines Mall, 1 pc)",
+            "SCW (Causeway Point), SNP (North Point), and SNS (Novena Square)",
+            "SWP (Waterway Point) and SHQ (HQ)"
+          ],
+          "answer": 1,
+          "why": "Singapore's 57-piece MYKITA portfolio is split evenly between SPP Parkway Parade (28 pcs) and SWG Westgate (28 pcs), with 1 piece of GERHARD-557 at STM Tampines Mall."
+        },
+        {
+          "section": "Malaysia Store Allocation & Category Mix",
+          "q": "Which Better Vision Malaysia store stocks MYKITA, and what is its verified 30 Nov 2026 snapshot breakdown?",
+          "options": [
+            "M1U (1 Utama) — 50 optical frames only",
+            "MTG (The Gardens Mall) — 29 SKUs / 29 pcs (24 Optical + 5 Sunglasses)",
+            "MVC (Sunway Velocity) — 15 sunglasses only",
+            "MAP (Ampang Point) — 29 optical frames only"
+          ],
+          "answer": 1,
+          "why": "All 29 MYKITA SKUs (29 pcs) in Malaysia are housed at MTG The Gardens Mall, comprising 24 optical frames and all 5 MYKITA sunglasses in the Group."
+        },
+        {
+          "section": "Group Overlap & Scarcity",
+          "q": "Across Better Vision SG & MY's 73 unique MYKITA SKUs, how many exact SKUs are shared by BOTH countries, and what is our scarcity rule?",
+          "options": [
+            "12 shared SKUs; 72 of 73 SKUs are stocked at just 1 piece per store",
+            "35 shared SKUs; every store holds 5 backup pieces per SKU",
+            "0 shared SKUs; SG and MY carry completely separate brands",
+            "29 shared SKUs; all stocked in pairs"
+          ],
+          "answer": 0,
+          "why": "Exactly 12 SKUs are stocked in both SG and MY (with 44 SG Only and 17 MY Only). Only GERHARD-557 sits at 2 SG stores (SPP + STM); every other SKU is 1 piece per store."
+        },
+        {
+          "section": "Verified RSP Tiers & Pricing Discipline",
+          "q": "What are the verified RSP ranges for MYKITA in Singapore and Malaysia (remembering SGD and RM are always quoted separately)?",
+          "options": [
+            "SG: S$350 – S$450 | MY: RM 1,200 – RM 1,500",
+            "SG: S$700 – S$860 | MY: RM 2,500 – RM 3,270",
+            "SG: S$1,200 – S$1,800 | MY: RM 4,500 – RM 6,000",
+            "Combine SG and MY totals into one blended currency figure"
+          ],
+          "answer": 1,
+          "why": "Verified MYKITA RSPs are S$700–S$860 in Singapore and RM 2,500–RM 3,270 in Malaysia. SGD and RM are never combined, and supplier pricing are never shared."
+        },
+        {
+          "section": "Live POS Awareness (Dec 13–19)",
+          "q": "Which 4 MYKITA SKUs recorded live POS sales between 14 and 18 Dec 2026 and require checking live store balance before pitching?",
+          "options": [
+            "CILIAN-056, SATU-653, LORENZO-465, WATERS-255",
+            "STUART-514 (SWG), CAT-283 (SPP), HARRISON-515 (SPP), and AVERY-223 (MTG)",
+            "NIKEN-051, JADA-653, KENTON-712, WIM-013",
+            "None — zero MYKITA units sold in December"
+          ],
+          "answer": 1,
+          "why": "Dec 13–19 POS extracts recorded 4 MYKITA sales: STUART-514 at SWG (14 Dec; MTG still holds 1 pc), CAT-283 at SPP (17 Dec), HARRISON-515 at SPP (18 Dec), and AVERY-223 at MTG (18 Dec)."
+        },
+        {
+          "section": "SKU Code Decoding",
+          "q": "How do Singapore POS code 'MYKFCILIAN-056' and Malaysia POS code 'MKT-CILIAN-GBC056' relate?",
+          "options": [
+            "They are two completely different models",
+            "They represent the exact same MYKITA SKU: Model CILIAN in Colour 056 (Gold/Black)",
+            "One is a sunglass and one is a contact lens",
+            "056 refers to the 56mm lens width"
+          ],
+          "answer": 1,
+          "why": "Both SG ('MYKF<MODEL>-<COL>') and MY ('MKT-<MODEL>-<ABBR><COL>') end in the exact same 3-digit Berlin colour code — here, 056 (Gold/Black) on model CILIAN."
+        },
+        {
+          "section": "High-Prescription Consultation",
+          "q": "A client with a high prescription loves MYKITA's lightness but worries thin metal rims will expose thick lens edges. Which collection should you recommend?",
+          "options": [
+            "LESSRIM — completely rimless silhouette",
+            "LITE ACETATE (e.g., SATU, KENTON, JADA, VEN, JUSTUS) with Acetate Renew inner rings inside steel rims",
+            "Ask them to avoid MYKITA entirely",
+            "Pitch sunglasses with demo lenses only"
+          ],
+          "answer": 1,
+          "why": "MYKITA LITE ACETATE fits slender ISCC PLUS certified Acetate Renew inner rings inside the surgical stainless steel chassis — concealing high-Rx lens edge thickness at a fraction of full-acetate weight."
+        },
+        {
+          "section": "Objection Handling & Closing",
+          "q": "When a client in Singapore or Malaysia says 'Metal frames always slide down my nose in this humidity,' what is the best Berlin-engineered response?",
+          "options": [
+            "Suggest wearing a sports strap with every pair",
+            "Highlight MYKITA's medical-grade soft silicone nose pads & temple tips, featherweight steel balance, and custom optician bridge tuning",
+            "Tell them all luxury frames slip in humid weather",
+            "Immediately offer a heavy discount without demonstrating the frame"
+          ],
+          "answer": 1,
+          "why": "MYKITA pairs featherweight Swedish steel with medical-grade soft silicone nose pads and temple tips that grip comfortably in tropical humidity, plus millimetre-precise optician adjustment."
+        }
+      ]
+    },
+    {
+      "slug": "savile-row",
+      "name": "Savile Row",
+      "subtitle": "London Heritage · 18k Rolled Gold since 1932",
+      "availability": "Both SG & MY",
+      "stores": "SG: SPP, SWG, STM · MY: MTG",
+      "skus_summary": "21 unique SKUs",
+      "sg_rsp": "See in-deck RSP",
+      "my_rsp": "See in-deck RSP",
+      "slide_count": 15,
+      "slides": [
+        {
+          "index": 1,
+          "image": "slides/savile-row/slide-01.webp",
+          "notes": ""
+        },
+        {
+          "index": 2,
+          "image": "slides/savile-row/slide-02.webp",
+          "notes": ""
+        },
+        {
+          "index": 3,
+          "image": "slides/savile-row/slide-03.webp",
+          "notes": ""
+        },
+        {
+          "index": 4,
+          "image": "slides/savile-row/slide-04.webp",
+          "notes": ""
+        },
+        {
+          "index": 5,
+          "image": "slides/savile-row/slide-05.webp",
+          "notes": ""
+        },
+        {
+          "index": 6,
+          "image": "slides/savile-row/slide-06.webp",
+          "notes": ""
+        },
+        {
+          "index": 7,
+          "image": "slides/savile-row/slide-07.webp",
+          "notes": ""
+        },
+        {
+          "index": 8,
+          "image": "slides/savile-row/slide-08.webp",
+          "notes": ""
+        },
+        {
+          "index": 9,
+          "image": "slides/savile-row/slide-09.webp",
+          "notes": ""
+        },
+        {
+          "index": 10,
+          "image": "slides/savile-row/slide-10.webp",
+          "notes": ""
+        },
+        {
+          "index": 11,
+          "image": "slides/savile-row/slide-11.webp",
+          "notes": ""
+        },
+        {
+          "index": 12,
+          "image": "slides/savile-row/slide-12.webp",
+          "notes": ""
+        },
+        {
+          "index": 13,
+          "image": "slides/savile-row/slide-13.webp",
+          "notes": ""
+        },
+        {
+          "index": 14,
+          "image": "slides/savile-row/slide-14.webp",
+          "notes": ""
+        },
+        {
+          "index": 15,
+          "image": "slides/savile-row/slide-15.webp",
+          "notes": ""
+        }
+      ],
+      "videos": [
+        "savile-row_video_1.mp4"
+      ],
+      "pass_mark": 10,
+      "quiz": [
+        {
+          "section": "Product Knowledge",
+          "q": "Where and when was Algha Works — the historic workshop behind Savile Row Eyewear — established by Max Wiseman?",
+          "options": [
+            "Savile Row, West London in 1965",
+            "Smeed Road, East London in 1932 using machinery and artisans relocated from Rathenow, Germany",
+            "Milan, Italy in 1954 as a fashion licensing house",
+            "Birmingham, England in 1988 after NHS deregulation"
+          ],
+          "answer": 1,
+          "why": "Max Wiseman & Co. (founded 1898) acquired two rolled-gold factories in Rathenow, Germany in 1932 and relocated their machinery and artisans to Smeed Road, East London as Algha Works."
+        },
+        {
+          "section": "Product Knowledge",
+          "q": "What makes Savile Row's 18kt rolled gold fundamentally superior to ordinary gold-plated fashion frames?",
+          "options": [
+            "It is spray-coated with a thin gold lacquer for a glossy finish",
+            "A continuous 18kt gold skin is mechanically bonded to the core metal — up to 6× thicker than standard gold plating — so it moves with the frame without flaking",
+            "It uses solid 24kt gold wire with no inner core",
+            "It is made from painted titanium alloy"
+          ],
+          "answer": 1,
+          "why": "Rolled gold is a jeweller's technique bonding a skin of 18kt gold around a base core through 140+ manual steps, delivering up to 6× the gold thickness of ordinary electroplating."
+        },
+        {
+          "section": "Product Knowledge",
+          "q": "A client asks: 'Are Savile Row frames still made in England or in Italy today?' What is the accurate, transparent answer?",
+          "options": [
+            "They are mass-produced in China and only designed in London",
+            "They have always been made exclusively in Italy since 1932",
+            "They originated at East London's Algha Works in 1932; in 2020, the exact antique 1930s Algha machinery was relocated to Cadore, Italy and refurbished at Kudos to continue authentic handmade production",
+            "They are 3D-printed in Bath, UK"
+          ],
+          "answer": 2,
+          "why": "In 2020, Algha's original 1930s machinery was moved to Cadore, Italy for master refurbishment, relaunching in 2022 at Kudos S.r.l. while preserving authentic handmade rolled-gold craftsmanship."
+        },
+        {
+          "section": "Product Knowledge",
+          "q": "Which iconic Savile Row frame in our Better Vision roster is the ONLY exact SKU stocked in BOTH Singapore (SPP) and Malaysia (MTG)?",
+          "options": [
+            "Round Eye · TTS/GD · 47mm",
+            "Executive · RH · 48mm",
+            "Panto · BK/RH · 47mm",
+            "Aviator · GD · 55mm"
+          ],
+          "answer": 1,
+          "why": "Executive RH 48mm (SAVFEXECUTIVE-RH-48 at SPP & SVR-EXECUTIVE-48-RH at MTG) — the famous NHS 722 half-moon frame worn by Queen Elizabeth II — is our sole shared SG & MY SKU."
+        },
+        {
+          "section": "Product Knowledge",
+          "q": "What are the verified Retail Selling Prices (RSP) for Savile Row Eyewear in Singapore and Malaysia?",
+          "options": [
+            "S$1,880 in Singapore and RM 4,800 in Malaysia",
+            "S$2,380 in Singapore (SPP) and RM 6,000 in Malaysia (MTG)",
+            "S$2,680 in Singapore and RM 6,500 in Malaysia",
+            "Prices vary by model between S$1,500 and S$3,200"
+          ],
+          "answer": 1,
+          "why": "Every Savile Row frame in our verified roster carries a uniform RSP of S$2,380 in Singapore (SPP Parkway Parade) and RM 6,000 in Malaysia (MTG The Gardens Mall). Always quote currencies separately."
+        },
+        {
+          "section": "Product Knowledge",
+          "q": "In Savile Row POS codes like 'SAVFBEAUFORT-TTS/GD-45' or 'SVR-PANTO-47-BK/RH', what do 'TTS/GD' and 'BK/RH' indicate?",
+          "options": [
+            "Titanium temple size and lens base curve",
+            "Tortoiseshell Windsor acetate rim over 18kt Rolled Gold (TTS/GD) and Black Windsor acetate rim over Rhodium/Palladium (BK/RH)",
+            "Tinted sun lens colours included with the frame",
+            "Two-tone temple hinges only"
+          ],
+          "answer": 1,
+          "why": "A slash code indicates a hand-wrapped acetate Windsor rim over the metal chassis: TTS/GD = Tortoiseshell Windsor / Gold; BK/RH = Black Windsor / Rhodium."
+        },
+        {
+          "section": "Product Knowledge",
+          "q": "Which Better Vision outlets physically hold Savile Row Eyewear inventory?",
+          "options": [
+            "All Better Vision SG and MY outlets carry 2 pieces each",
+            "SPP (Parkway Parade, 10 pcs) in Singapore and MTG (The Gardens Mall, 12 pcs) in Malaysia",
+            "SVC (VivoCity) in Singapore and M1U (One Utama) in Malaysia",
+            "Only SHQ and MHQ warehouses by special order"
+          ],
+          "answer": 1,
+          "why": "Savile Row is concentrated in our luxury flagship destinations: SPP Parkway Parade (10 SKUs / 10 pcs) in SG and MTG The Gardens Mall (12 SKUs / 12 pcs) in MY."
+        },
+        {
+          "section": "Product Knowledge",
+          "q": "What distinguishes the 'Shallow Panto' (SH Panto) from the classic 'Panto' silhouette?",
+          "options": [
+            "It has a square rectangular eye shape",
+            "It has a shorter vertical lens height ('Shallow Height') for a sleeker, more compact profile",
+            "It only comes in 55mm oversized fittings",
+            "It is a rimless titanium frame"
+          ],
+          "answer": 1,
+          "why": "SH Panto stands for 'Shallow Height' — sharing the timeless Panto DNA with a slightly shorter vertical lens depth for a subtler, lighter look."
+        },
+        {
+          "section": "Product Knowledge",
+          "q": "Which Savile Row model is distinguished by its hallmark bare-metal 'W' saddle bridge with zero nose pads?",
+          "options": [
+            "Quadra",
+            "Executive",
+            "Warwick",
+            "Aviator"
+          ],
+          "answer": 2,
+          "why": "The Warwick features Savile Row's sculptural hand-formed 'W' saddle bridge (stocked in RH 47 & BK/RH 47 at SPP, and bare GD 45 at MTG)."
+        },
+        {
+          "section": "Product Knowledge",
+          "q": "Which two iconic models are currently stocked EXCLUSIVELY at MTG (The Gardens Mall, Malaysia) with zero units in Singapore?",
+          "options": [
+            "Aviator and Beaufort",
+            "Panto (4 SKUs) and Quadra (3 SKUs)",
+            "Executive and Warwick",
+            "Round Eye and Shallow Panto"
+          ],
+          "answer": 1,
+          "why": "Panto (4 SKUs) and Quadra (3 SKUs) are MY-only models at MTG, while Aviator (1 SKU) and Beaufort (2 SKUs) are SG-only models at SPP."
+        },
+        {
+          "section": "Product Knowledge",
+          "q": "A client with high myopia (-7.50D) worries that a 45mm eye size like Beaufort 45, Panto 45, or Round Eye 45 is 'too small'. How should you advise them?",
+          "options": [
+            "Agree and steer them toward the 55mm Aviator instead",
+            "Explain that compact 45–47mm vintage proportions sit closer to the eyes and dramatically reduce lens edge thickness and weight — especially with 1.67/1.74 high-index lenses and a Windsor rim",
+            "Tell them Savile Row frames cannot take prescriptions stronger than -3.00D",
+            "Offer an immediate 40% discount to close the sale"
+          ],
+          "answer": 1,
+          "why": "Compact 45–47mm eye sizes are a major optical advantage for high prescriptions, keeping lens edges ultra-thin while Windsor rims neatly disguise edge thickness."
+        },
+        {
+          "section": "Product Knowledge",
+          "q": "What natural scarcity and assurance points should staff highlight when closing a Savile Row sale?",
+          "options": [
+            "Frames are mass-stocked in 50+ units per store with a 30-day warranty",
+            "Global made-to-order Savile Row frames take up to 8 weeks (16 weeks bespoke), whereas our cabinet holds 1-of-1 ready-to-wear stock today backed by a 24-month manufacturer warranty and certificate of authenticity",
+            "Clients must wait 6 months for any Savile Row frame",
+            "Only frames purchased in London include a warranty"
+          ],
+          "answer": 1,
+          "why": "Highlighting 1-of-1 ready-to-wear availability (vs up to an 8-week global made-to-order wait) plus Savile Row's 24-month warranty and certificate of authenticity closes high-value sales without discounting."
+        }
+      ]
+    },
+    {
+      "slug": "japonism",
+      "name": "Japonism",
+      "subtitle": "Sabae Japan Sculptural Titanium Engineering",
+      "availability": "Both SG & MY",
+      "stores": "SG: SPP (Parkway Parade) · MY: MTG (The Gardens Mall)",
+      "skus_summary": "20 unique SKUs (13 SG Only, 7 MY Only)",
+      "sg_rsp": "See in-deck RSP",
+      "my_rsp": "See in-deck RSP",
+      "slide_count": 15,
+      "slides": [
+        {
+          "index": 1,
+          "image": "slides/japonism/slide-01.webp",
+          "notes": ""
+        },
+        {
+          "index": 2,
+          "image": "slides/japonism/slide-02.webp",
+          "notes": ""
+        },
+        {
+          "index": 3,
+          "image": "slides/japonism/slide-03.webp",
+          "notes": ""
+        },
+        {
+          "index": 4,
+          "image": "slides/japonism/slide-04.webp",
+          "notes": ""
+        },
+        {
+          "index": 5,
+          "image": "slides/japonism/slide-05.webp",
+          "notes": ""
+        },
+        {
+          "index": 6,
+          "image": "slides/japonism/slide-06.webp",
+          "notes": ""
+        },
+        {
+          "index": 7,
+          "image": "slides/japonism/slide-07.webp",
+          "notes": ""
+        },
+        {
+          "index": 8,
+          "image": "slides/japonism/slide-08.webp",
+          "notes": ""
+        },
+        {
+          "index": 9,
+          "image": "slides/japonism/slide-09.webp",
+          "notes": ""
+        },
+        {
+          "index": 10,
+          "image": "slides/japonism/slide-10.webp",
+          "notes": ""
+        },
+        {
+          "index": 11,
+          "image": "slides/japonism/slide-11.webp",
+          "notes": ""
+        },
+        {
+          "index": 12,
+          "image": "slides/japonism/slide-12.webp",
+          "notes": ""
+        },
+        {
+          "index": 13,
+          "image": "slides/japonism/slide-13.webp",
+          "notes": ""
+        },
+        {
+          "index": 14,
+          "image": "slides/japonism/slide-14.webp",
+          "notes": ""
+        },
+        {
+          "index": 15,
+          "image": "slides/japonism/slide-15.webp",
+          "notes": ""
+        }
+      ],
+      "videos": [
+        "japonism_video_1.mp4",
+        "japonism_video_2.mp4"
+      ],
+      "pass_mark": 10,
+      "quiz": [
+        {
+          "section": "Product Knowledge",
+          "q": "Which Japanese eyewear house launched JAPONISM in 1996, and in which city is every frame manufactured?",
+          "options": [
+            "Matsuda in Tokyo",
+            "Boston Club Co., Ltd. in Sabae, Fukui",
+            "Masunaga in Osaka",
+            "999.9 in Kyoto"
+          ],
+          "answer": 1,
+          "why": "JAPONISM is the flagship house brand of Boston Club Co., Ltd. (founded 1984), launched in 1996 in Sabae, Fukui Prefecture — Japan's eyewear capital producing ~96% of all Japanese frames."
+        },
+        {
+          "section": "Product Knowledge",
+          "q": "Roughly how many artisan operations and months of production go into crafting a JAPONISM Sense or Projection frame in Sabae?",
+          "options": [
+            "40 operations over 2 weeks",
+            "100 operations over 1 month",
+            "400+ operations over 5+ months",
+            "1,000 operations over 2 years"
+          ],
+          "answer": 2,
+          "why": "Official Boston Club documentation confirms JAPONISM Sense and Projection frames require more than 5 months and 400+ specialised operations, mostly hand-finished by Sabae artisans."
+        },
+        {
+          "section": "Product Knowledge",
+          "q": "What is the patented mechanical hallmark of the JAPONISM Projection (JP) series, such as JP-050 (SPP) and JP-030 (MTG)?",
+          "options": [
+            "Magnetic clip-on sun shields",
+            "A screwless Rudder/Ladder Hinge tested to 100,000+ open–close cycles",
+            "Foldable travel bridges",
+            "24k solid gold nose pads"
+          ],
+          "answer": 1,
+          "why": "Projection features Boston Club's proprietary screwless Rudder/Ladder Hinge tested to 100,000+ cycles with modular replaceable parts so temples never loosen."
+        },
+        {
+          "section": "Product Knowledge",
+          "q": "Which JAPONISM series represents the ultra-luxury mechanical flagship tier (e.g., JD-019 at S$1,270 / RM 4,450)?",
+          "options": [
+            "JN — Regular Series",
+            "JS — Sense Series",
+            "JP — Projection Series",
+            "JD — DiESS Series"
+          ],
+          "answer": 3,
+          "why": "DiESS (prefix JD) is Japonism's top-tier flagship line featuring Bio-Titan Lex balance, integrated titanium sheet-springs, and sculpted fronts."
+        },
+        {
+          "section": "Product Knowledge",
+          "q": "What does the name of the JAPONISM 'SENSE' (JS) series represent?",
+          "options": [
+            "Five Sabae factory districts",
+            "Five traditional Japanese hues (Shikkoku, Enji, Noshimehanairo, Sabitetsuonando, Ebicha)",
+            "Five lens index categories",
+            "Five titanium alloy grades"
+          ],
+          "answer": 1,
+          "why": "Born during a design tour of Kyoto temples, S·E·N·S·E takes the first letters of five traditional Japanese colours and pairs them with artisanal tsuchime (hammered metal) details."
+        },
+        {
+          "section": "Product Knowledge",
+          "q": "What is the approximate total weight (including dummy lenses) of the rimless Regular icon JN-638 / JN-638-IR — making it ideal for the 'Palm Weight Test'?",
+          "options": [
+            "~15 grams",
+            "~32 grams",
+            "~48 grams",
+            "~60 grams"
+          ],
+          "answer": 0,
+          "why": "JN-638 / JN-638-IR weighs approximately 15g thanks to its pure titanium rimless front and supple β-titanium temples."
+        },
+        {
+          "section": "Product Knowledge",
+          "q": "Which two Better Vision flagship stores stock our verified December 2026 JAPONISM inventory?",
+          "options": [
+            "SCW (Singapore) & M1U (Malaysia)",
+            "SPP Parkway Parade (13 pcs) & MTG The Gardens Mall (7 pcs)",
+            "SVC VivoCity (13 pcs) & MKL (7 pcs)",
+            "STM Tampines (10 pcs) & MTG (10 pcs)"
+          ],
+          "answer": 1,
+          "why": "All 13 verified SG pieces sit at SPP Parkway Parade (S$550–S$1,270) and all 7 verified MY pieces sit at MTG The Gardens Mall (RM 2,380–RM 4,450)."
+        },
+        {
+          "section": "Product Knowledge",
+          "q": "How many exact colourway SKUs overlap across SG and MY, and which two model families are shared in complementary colourways?",
+          "options": [
+            "5 exact overlaps; JS-171 & JP-050",
+            "0 exact SKU overlaps; JD-019 & JN-638 are shared model families in different colours",
+            "7 exact overlaps; all MY SKUs duplicate SG",
+            "2 exact overlaps; JD-012 & JS-106"
+          ],
+          "answer": 1,
+          "why": "There are 0 exact colourway duplicates across SG & MY (13 SG Only + 7 MY Only = 20 unique single-piece SKUs), while JD-019 and JN-638 are shared model families in distinct colourways."
+        },
+        {
+          "section": "Product Knowledge",
+          "q": "What high-performance front material is used on JP-050 (SPP) and JD-017 (SPP) for superior hardness, heat resistance, and zero warping?",
+          "options": [
+            "Standard injected ABS plastic",
+            "German Trogamid nylon",
+            "Polycarbonate",
+            "Carbon-coated brass"
+          ],
+          "answer": 1,
+          "why": "JP-050 and JD-017 use German Trogamid — an industrial-grade nylon prized for dimensional stability, heat resistance, and crisp solid texture."
+        },
+        {
+          "section": "Product Knowledge",
+          "q": "On MTG's JS-156 (RM 2,380), what signature artisanal surface detail should you invite the client to feel on the temples?",
+          "options": [
+            "Leather stitching",
+            "Tsuchime (traditional Japanese hammered metal pattern)",
+            "Rubber sports grips",
+            "Laser-etched brand monograms"
+          ],
+          "answer": 1,
+          "why": "JS-156 showcases tsuchime — a refined hammered metal surface pattern inspired by traditional Japanese craft."
+        },
+        {
+          "section": "Product Knowledge",
+          "q": "Which lens recommendation best preserves the ~15g featherlight feel and drill-mount durability of rimless icons JN-638 and JP-030?",
+          "options": [
+            "Standard 1.50 CR-39 plastic lenses",
+            "Mineral glass lenses",
+            "Impact-resistant 1.60 / 1.67 MR-8 or Trivex lenses with premium AR",
+            "Uncoated thick 1.56 lenses"
+          ],
+          "answer": 2,
+          "why": "High-tensile 1.60 / 1.67 MR-8 or Trivex prevents drill-mount stress cracks while keeping rimless frames featherlight."
+        },
+        {
+          "section": "Product Knowledge",
+          "q": "A client asks why JD-019 costs S$1,270 (SPP) / RM 4,450 (MTG) without a famous European fashion logo. What is the best quiet-luxury response?",
+          "options": [
+            "Offer an immediate 40% discount",
+            "Say it's expensive because of shipping from Japan",
+            "Explain that 100% of the value goes into Sabae titanium engineering, 400+ artisan steps over 5+ months, and 12-hour balance rather than licensing fees",
+            "Redirect them to a mass-market logo brand"
+          ],
+          "answer": 2,
+          "why": "Quiet luxury is sold through verifiable craft and tactile comfort — Sabae's 400+ operations, pure titanium balance, and zero licensing markup."
+        }
+      ]
+    },
+    {
+      "slug": "miu-miu",
+      "name": "Miu Miu",
+      "subtitle": "Rebellious Milanese Luxury & Architectural Silhouettes",
+      "availability": "Both SG & MY",
+      "stores": "SG: SPP (27), SWG (1) · MY: MTG (37 pcs)",
+      "skus_summary": "62 unique SKUs (2 Both, 26 SG Only, 34 MY Only)",
+      "sg_rsp": "S$530 – S$1,030",
+      "my_rsp": "RM 1,380 – RM 3,385",
+      "slide_count": 26,
+      "slides": [
+        {
+          "index": 1,
+          "image": "slides/miu-miu/slide-01.webp",
+          "notes": "TRAINER NOTES — SLIDE 1 (COVER):\nWelcome to the Better Vision SG & MY Miu Miu Eyewear Interactive Training Lookbook. Use the top navigation bar on any slide to jump directly between Heritage, USPs, Craftsmanship, Campaign Video, SKU Decoding, Stock Matrix, 62-SKU Photo Lookbook, Interactive Challenges, and Certification Quiz. All prices are verified Retail Selling Prices (RSP) with SGD and RM kept strictly separate."
+        },
+        {
+          "index": 2,
+          "image": "slides/miu-miu/slide-02.webp",
+          "notes": "TRAINER NOTES — SLIDE 2 (BRAND HERITAGE):\n• Founded in 1993 in Milan by Miuccia Prada as her personal, experimental sister maison to Prada, named after her childhood family nickname.\n• Since 2006, Miu Miu has presented its ready-to-wear runway shows in Paris, becoming one of the world's most talked-about luxury houses among Gen-Z, Millennials, and high-fashion collectors.\n• EssilorLuxottica has manufactured and distributed Miu Miu eyewear under license since 2003 — renewed in December 2024 through 2030 (with option to 2035), uniting Milanese creative direction with Italian optical craftsmanship.\n• Key floor talking point: Prada represents architectural restraint; Miu Miu is its witty, bold, fashion-forward counterpoint."
+        },
+        {
+          "index": 3,
+          "image": "slides/miu-miu/slide-03.webp",
+          "notes": "TRAINER NOTES — SLIDE 3 (5 USPs — FULL FLOOR DEMO SCRIPTS):\n1. Viral Oval Silhouettes: The MU 04ZS/04ZSF (Regard) and MU 01XV ('Bayonetta' / Librarian Chic) are among the most-searched luxury silhouettes globally. Pitch them as instant wardrobe elevators.\n2. Vertical Gold Logo Plaque: Unlike loud billboard logos, Miu Miu stacks its lettering vertically right into the hinge architecture — doubling as both jewellery and structural hardware.\n3. Sculpted Italian Acetate: Crafted by EssilorLuxottica in Italy with high-gloss bevelled rims and rich Havana/Black tones.\n4. Ultra-Slim Wire & Rimless: 50-series opticals (MU 50ZV, 51ZV, 52ZV, 53ZV) and shield sunnies (MU A51S, A50S, B51S) weigh next to nothing while delivering runway impact.\n5. Asian Low-Bridge Fits: Models ending in 'F' or 'U' (e.g. 04ZSF, A06SF, 02WVF, 10ZVU) feature taller nose pads and tailored pantoscopic tilt so frames never touch cheekbones."
+        },
+        {
+          "index": 4,
+          "image": "slides/miu-miu/slide-04.webp",
+          "notes": "TRAINER NOTES — SLIDE 4 (MACRO CRAFTSMANSHIP):\nUse these 4 macro callouts when physically inspecting a frame with a client:\n1. Vertical Gold Temple Plaque (MU 04ZSF): Show the stacked gold MIU MIU lettering integrated seamlessly into the hinge + crisp 'MIU MIU MADE IN ITALY' inner temple stamp.\n2. Sculpted Oval Acetate: Point out the rounded bevels and slim profile that make bold black/Havana frames feel feminine and light.\n3. Rimless Shield & Wire (MU A51S): Highlight how the 3D gold logo is bolted cleanly onto the frameless shield lens with ultra-slim gold wire temples.\n4. Custom Nose Pads & Bridge (MU 50ZV): Adjustable metallic/silicone nose pads allow optometrists to dial in a weightless, zero-slip fit for every nose bridge."
+        },
+        {
+          "index": 5,
+          "image": "slides/miu-miu/slide-05.webp",
+          "notes": "TRAINER NOTES — SLIDE 5 (OFFICIAL CAMPAIGN FILM):\n• Official Miu Miu Eyewear Fall/Winter 2024 Campaign (15s, embedded offline MP4 with official campaign music track normalized to -16 LUFS AAC 128k).\n• Click directly on the portrait film frame in PowerPoint Slide Show mode to play offline. If presenting in a browser preview without local media playback, click the 'WATCH OFFICIAL YOUTUBE LINK' button (https://www.youtube.com/watch?v=hjj-X2tRZ6Y).\n• Ask staff after watching: 'Notice how the model wears the oval frame slightly lower — effortless, intellectual, and bold. That's the exact styling mood to recreate at the mirror.'"
+        },
+        {
+          "index": 6,
+          "image": "slides/miu-miu/slide-06.webp",
+          "notes": "TRAINER NOTES — SLIDE 6 (SKU CODE DECODING):\n• EssilorLuxottica codes Miu Miu frames as 0MU (or VMU optical / SMU sun). Our SG POS writes MIUF (optical) or MIUS (sun); our MY POS writes MIU-.\n• Numbering shortcut: Models starting with 01–13 (or A06, B01–B13, C01–C02) are Acetate; models starting with 50–56 (or A50–A56, B51–B53, C50–C51) are Metal or Rimless Wire.\n• Suffix F or U indicates Alternate / Low-Bridge Fit — ideal for Asian facial proportions.\n• Common Luxottica frame colour prefixes: 1AB / 16K = Black, ZVN / ZVF / 5AK = Pale Gold / Gold, 1BC = Silver, 12W / 08Q / 21I = Havana/Tortoise."
+        },
+        {
+          "index": 7,
+          "image": "slides/miu-miu/slide-07.webp",
+          "notes": "TRAINER NOTES — SLIDE 7 (GROUP INVENTORY MATRIX):\n• Never combine SGD and RM figures. SG prices are in SGD (incl. 9% GST at POS); MY prices are in RM.\n• Click any of the 3 top KPI cards to jump straight to that availability tier in the Photo Lookbook!\n• Note the single Westgate (SWG) piece: MU 50ZV-26C1O1-52 (S$600) — all other 27 SG pieces sit at SPP Parkway Parade.\n• All 37 MY pieces sit at MTG The Gardens Mall, with MU 01WVF-08Q1O1-54 holding 2 pcs.\n• POS verification: 0 Miu Miu units sold in SG (Dec 13–19) and 0 sold in MY (Dec 1–19) — snapshot stock is 100% live as of 19 Dec 2026."
+        },
+        {
+          "index": 8,
+          "image": "slides/miu-miu/slide-08.webp",
+          "notes": "TRAINER NOTES — SLIDE 8 (BOTH SG & MY HERO SKUs):\nThese 2 exact SKUs are stocked in BOTH Singapore and Malaysia:\n1. MU 04ZSF · 1AB5S0 · 50 (Black Regard Oval Sunglasses) — S$640 at SPP Parkway Parade, RM 2,100 at MTG The Gardens Mall.\n2. MU 50ZV · 26C1O1 · 52 (Gold/Havana Wire Optical) — S$600 at SWG Westgate, RM 1,780 at MTG The Gardens Mall."
+        },
+        {
+          "index": 9,
+          "image": "slides/miu-miu/slide-09.webp",
+          "notes": "TRAINER NOTES — SLIDE 9 (Singapore Only — SPP Parkway Parade (6 SKUs)):\n• MU 01VV (12W1O1, 52mm, Optical Frame): S$530  ·  SPP (1 pc) — Sculpted Italian acetate · playful elegance\n• MU 01XV (12W1O1, 50mm, Optical Frame): S$530  ·  SPP (1 pc) — FW23 runway oval · hinge logo\n• MU 01YVF (16K1O1, 53mm, Optical Frame): S$530  ·  SPP (1 pc) — Low-bridge acetate · everyday Italian chic\n• MU 02WVF (16K1O1, 50mm, Optical Frame): S$530  ·  SPP (1 pc) — Low-bridge acetate · everyday Italian chic\n• MU 02WVF (19P1O1, 50mm, Optical Frame): S$530  ·  SPP (1 pc) — Low-bridge acetate · everyday Italian chic\n• MU 02YVF (16K1O1, 54mm, Optical Frame): S$600  ·  SPP (1 pc) — Low-bridge acetate · everyday Italian chic"
+        },
+        {
+          "index": 10,
+          "image": "slides/miu-miu/slide-10.webp",
+          "notes": "TRAINER NOTES — SLIDE 10 (Singapore Only — SPP Parkway Parade (6 SKUs)):\n• MU 02YVF (26E1O1, 54mm, Optical Frame): S$600  ·  SPP (1 pc) — Low-bridge acetate · everyday Italian chic\n• MU 04ZSF (21I80Q, 50mm, Sunglasses): S$640  ·  SPP (1 pc) — Viral Regard oval · vertical logo\n• MU 07XVF (08Q1O1, 55mm, Optical Frame): S$530  ·  SPP (1 pc) — Low-bridge acetate · everyday Italian chic\n• MU 09XVF (21I1O1, 55mm, Optical Frame): S$530  ·  SPP (1 pc) — Low-bridge acetate · everyday Italian chic\n• MU 50ZV (5AK1O1, 52mm, Optical Frame): S$600  ·  SPP (1 pc) — Featherlight wire · Asian-ready pads\n• MU 50ZV (7OE1O1, 52mm, Optical Frame): S$600  ·  SPP (1 pc) — Featherlight wire · Asian-ready pads"
+        },
+        {
+          "index": 11,
+          "image": "slides/miu-miu/slide-11.webp",
+          "notes": "TRAINER NOTES — SLIDE 11 (Singapore Only — SPP Parkway Parade (6 SKUs)):\n• MU 51ZV (1BC1O1, 52mm, Optical Frame): S$600  ·  SPP (1 pc) — Sculpted metal · refined temple logo\n• MU 51ZV (ZVF1O1, 52mm, Optical Frame): S$600  ·  SPP (1 pc) — Sculpted metal · refined temple logo\n• MU 52YS (ZVN20F, 54mm, Sunglasses): S$680  ·  SPP (1 pc) — Iconic metal oval · effortless glam\n• MU 52ZV (5AK1O1, 53mm, Optical Frame): S$570  ·  SPP (1 pc) — Sculpted metal · refined temple logo\n• MU A06SF (16K10I, 54mm, Sunglasses): S$640  ·  SPP (1 pc) — Bold sculpted acetate · low-bridge fit\n• MU A06SF (21I80Q, 54mm, Sunglasses): S$640  ·  SPP (1 pc) — Bold sculpted acetate · low-bridge fit"
+        },
+        {
+          "index": 12,
+          "image": "slides/miu-miu/slide-12.webp",
+          "notes": "TRAINER NOTES — SLIDE 12 (Singapore Only — SPP Parkway Parade (4 SKUs)):\n• MU A51S (1BC10Y, 75mm, Sunglasses): S$1,030  ·  SPP (1 pc) — Statement rimless shield · runway edge\n• MU A51S (5AK5S0, 75mm, Sunglasses): S$1,030  ·  SPP (1 pc) — Statement rimless shield · runway edge\n• MU B01SF (16K90Q, 58mm, Sunglasses): S$680  ·  SPP (1 pc) — Low-bridge sun · signature Miu Miu\n• MU B04SF (16K80Q, 53mm, Sunglasses): S$710  ·  SPP (1 pc) — Bold sculpted acetate · low-bridge fit"
+        },
+        {
+          "index": 13,
+          "image": "slides/miu-miu/slide-13.webp",
+          "notes": "TRAINER NOTES — SLIDE 13 (Singapore Only — SPP Parkway Parade (4 SKUs)):\n• MU B13SF (16K08Z, 52mm, Sunglasses): S$710  ·  SPP (1 pc) — Bold sculpted acetate · low-bridge fit\n• MU B13SF (27L10Y, 52mm, Sunglasses): S$710  ·  SPP (1 pc) — Bold sculpted acetate · low-bridge fit\n• MU B51S (ZVN70B, 47mm, Sunglasses): S$750  ·  SPP (1 pc) — Ultra-slim wire sun · playful tint\n• MU B53S (5AK20P, 44mm, Sunglasses): S$1,030  ·  SPP (1 pc) — Ultra-slim wire sun · playful tint"
+        },
+        {
+          "index": 14,
+          "image": "slides/miu-miu/slide-14.webp",
+          "notes": "TRAINER NOTES — SLIDE 14 (Malaysia Only — MTG The Gardens Mall (6 SKUs)):\n• MU 01WVF (08Q1O1, 54mm, Optical Frame): RM 1,580  ·  MTG (2 pcs) — Low-bridge acetate · everyday Italian chic\n• MU 01XV (1AB1O1, 50mm, Optical Frame): RM 1,580  ·  MTG (1 pc) — FW23 runway oval · hinge logo\n• MU 01YSF (12W20I, 51mm, Sunglasses): RM 2,100  ·  MTG (1 pc) — Low-bridge sun · signature Miu Miu\n• MU 01ZS (VAU70D, 55mm, Sunglasses): RM 1,860  ·  MTG (1 pc) — Regard acetate sun · vertical plaque\n• MU 02ZVF (16K1O1, 53mm, Optical Frame): RM 1,680  ·  MTG (1 pc) — Low-bridge acetate · everyday Italian chic\n• MU 02ZVF (22I1O1, 53mm, Optical Frame): RM 1,680  ·  MTG (1 pc) — Low-bridge acetate · everyday Italian chic"
+        },
+        {
+          "index": 15,
+          "image": "slides/miu-miu/slide-15.webp",
+          "notes": "TRAINER NOTES — SLIDE 15 (Malaysia Only — MTG The Gardens Mall (6 SKUs)):\n• MU 03YSF (10G5S0, 54mm, Sunglasses): RM 1,860  ·  MTG (1 pc) — Low-bridge sun · signature Miu Miu\n• MU 04ZSF (14240D, 50mm, Sunglasses): RM 2,100  ·  MTG (1 pc) — Viral Regard oval · vertical logo\n• MU 04ZSF (21C40O, 50mm, Sunglasses): RM 2,100  ·  MTG (1 pc) — Viral Regard oval · vertical logo\n• MU 04ZSF (22C60O, 50mm, Sunglasses): RM 2,100  ·  MTG (1 pc) — Viral Regard oval · vertical logo\n• MU 05XVF (15Z1O1, 54mm, Optical Frame): RM 1,380  ·  MTG (1 pc) — Low-bridge acetate · everyday Italian chic\n• MU 06ZS (13T1P1, 50mm, Sunglasses): RM 2,100  ·  MTG (1 pc) — Regard acetate sun · vertical plaque"
+        },
+        {
+          "index": 16,
+          "image": "slides/miu-miu/slide-16.webp",
+          "notes": "TRAINER NOTES — SLIDE 16 (Malaysia Only — MTG The Gardens Mall (6 SKUs)):\n• MU 08XVF (12U1O1, 54mm, Optical Frame): RM 1,580  ·  MTG (1 pc) — Low-bridge acetate · everyday Italian chic\n• MU 08XVF (12W1O1, 54mm, Optical Frame): RM 1,580  ·  MTG (1 pc) — Low-bridge acetate · everyday Italian chic\n• MU 10ZVU (16K1O1, 49mm, Optical Frame): RM 1,480  ·  MTG (1 pc) — Low-bridge acetate · everyday Italian chic\n• MU 11ZSF (16K01O, 52mm, Sunglasses): RM 2,100  ·  MTG (1 pc) — Regard acetate sun · vertical plaque\n• MU 11ZSF (16K5S0, 52mm, Sunglasses): RM 2,100  ·  MTG (1 pc) — Regard acetate sun · vertical plaque\n• MU 50ZV (1BC1O1, 52mm, Optical Frame): RM 1,780  ·  MTG (1 pc) — Featherlight wire · Asian-ready pads"
+        },
+        {
+          "index": 17,
+          "image": "slides/miu-miu/slide-17.webp",
+          "notes": "TRAINER NOTES — SLIDE 17 (Malaysia Only — MTG The Gardens Mall (6 SKUs)):\n• MU 51XV (ZVF1O1, 54mm, Optical Frame): RM 1,780  ·  MTG (1 pc) — Sculpted metal · refined temple logo\n• MU 52ZS (ZVN50D, 58mm, Sunglasses): RM 2,220  ·  MTG (1 pc) — Iconic metal oval · effortless glam\n• MU 53ZV (ZVF1O1, 51mm, Optical Frame): RM 1,780  ·  MTG (1 pc) — Sculpted metal · refined temple logo\n• MU A06SF (14L09Z, 54mm, Sunglasses): RM 2,100  ·  MTG (1 pc) — Bold sculpted acetate · low-bridge fit\n• MU A06SF (22C60O, 54mm, Sunglasses): RM 2,100  ·  MTG (1 pc) — Bold sculpted acetate · low-bridge fit\n• MU A50S (5AK7R1, 68mm, Sunglasses): RM 2,580  ·  MTG (1 pc) — Statement rimless shield · runway edge"
+        },
+        {
+          "index": 18,
+          "image": "slides/miu-miu/slide-18.webp",
+          "notes": "TRAINER NOTES — SLIDE 18 (Malaysia Only — MTG The Gardens Mall (6 SKUs)):\n• MU A51S (ZVN90O, 75mm, Sunglasses): RM 3,385  ·  MTG (1 pc) — Statement rimless shield · runway edge\n• MU A56S (5AK90L, 66mm, Sunglasses): RM 2,460  ·  MTG (1 pc) — Statement rimless shield · runway edge\n• MU B01SF (25E80Q, 58mm, Sunglasses): RM 2,220  ·  MTG (1 pc) — Low-bridge sun · signature Miu Miu\n• MU B10SU (26L20Y, 55mm, Sunglasses): RM 2,100  ·  MTG (1 pc) — Low-bridge sun · signature Miu Miu\n• MU B11SU (14L4I0, 55mm, Sunglasses): RM 2,220  ·  MTG (1 pc) — Low-bridge sun · signature Miu Miu\n• MU B11SU (16K80Q, 55mm, Sunglasses): RM 2,220  ·  MTG (1 pc) — Low-bridge sun · signature Miu Miu"
+        },
+        {
+          "index": 19,
+          "image": "slides/miu-miu/slide-19.webp",
+          "notes": "TRAINER NOTES — SLIDE 19 (Malaysia Only — MTG The Gardens Mall (4 SKUs)):\n• MU C01SF (16K80Q, 54mm, Sunglasses): RM 2,220  ·  MTG (1 pc) — Low-bridge sun · signature Miu Miu\n• MU C02SF (1AB80Q, 54mm, Sunglasses): RM 2,040  ·  MTG (1 pc) — Low-bridge sun · signature Miu Miu\n• MU C50S (ZVF80S, 52mm, Sunglasses): RM 2,220  ·  MTG (1 pc) — Ultra-slim wire sun · playful tint\n• MU C51S (ZVN70O, 54mm, Sunglasses): RM 2,220  ·  MTG (1 pc) — Ultra-slim wire sun · playful tint"
+        },
+        {
+          "index": 20,
+          "image": "slides/miu-miu/slide-20.webp",
+          "notes": "TRAINER NOTES — SLIDE 20 (INTERACTIVE CHALLENGE 01):\nAsk one optical stylist to answer out loud before clicking 'TAP TO REVEAL WINNING LINE' (jumps directly to Slide 21)."
+        },
+        {
+          "index": 21,
+          "image": "slides/miu-miu/slide-21.webp",
+          "notes": "TRAINER NOTES — SLIDE 21 (REVEAL 01):\n“Prada is architectural poise; Miu Miu is Miuccia Prada’s playful, rebellious twist — with the vertical gold hinge logo.”\nKey takeaways:\n1. Same Milan Pedigree: Founded 1993 by Miuccia Prada · Prada Group luxury house.\n2. Distinct Silhouette: Iconic low-profile Regard oval & jewellery-like hinge.\n3. Mirror Moment: Let the client try MU 04ZSF — instant fashion lift."
+        },
+        {
+          "index": 22,
+          "image": "slides/miu-miu/slide-22.webp",
+          "notes": "TRAINER NOTES — SLIDE 22 (INTERACTIVE CHALLENGE 02):\nAsk one optical stylist to answer out loud before clicking 'TAP TO REVEAL WINNING LINE' (jumps directly to Slide 23)."
+        },
+        {
+          "index": 23,
+          "image": "slides/miu-miu/slide-23.webp",
+          "notes": "TRAINER NOTES — SLIDE 23 (REVEAL 02):\n“Look for 50-series metal (adjustable nose pads, e.g. MU 50ZV) or F/U suffix low-bridge acetate (e.g. MU 04ZSF, 10ZVU).”\nKey takeaways:\n1. 50–56 = Metal Wire: Featherlight with customisable nose pads for zero slip.\n2. F / U = Low-Bridge: Engineered for Asian bridges — sits clean off cheeks.\n3. Verify Store Stock: MU 50ZV sits at SWG (S$600) & MTG (RM 1,780)."
+        },
+        {
+          "index": 24,
+          "image": "slides/miu-miu/slide-24.webp",
+          "notes": "TRAINER NOTES — SLIDE 24 (INTERACTIVE CHALLENGE 03):\nAsk one optical stylist to answer out loud before clicking 'TAP TO REVEAL WINNING LINE' (jumps directly to Slide 25)."
+        },
+        {
+          "index": 25,
+          "image": "slides/miu-miu/slide-25.webp",
+          "notes": "TRAINER NOTES — SLIDE 25 (REVEAL 03):\n“Turn the temple sideways — that vertical gold plaque is structural Italian hinge engineering, made by EssilorLuxottica.”\nKey takeaways:\n1. Tactile Proof: High-gloss Italian acetate + precision-balanced hinges.\n2. Rx & Tint Upgrade: Pair optical frames with fashion tints or 1.67 high-index.\n3. Protect the Margin: Sell desire and fit — never lead with discounts."
+        },
+        {
+          "index": 26,
+          "image": "slides/miu-miu/slide-26.webp",
+          "notes": "TRAINER NOTES — SLIDE 26 (CLOSING & QUIZ LAUNCH):\nShare the live Miu Miu Staff Certification Quiz link with every optical stylist after the session. Staff select their country (SG or MY) and store outlet, complete all 12 questions (pass mark 80% = 10/12), and click 'Copy Result for Store Manager' to log certification. Signed: BV AI Group Inventory Controller."
+        }
+      ],
+      "videos": [
+        "miu-miu_video_1.mp4"
+      ],
+      "pass_mark": 10,
+      "quiz": [
+        {
+          "section": "Product Knowledge",
+          "q": "Who founded Miu Miu in Milan in 1993, and where does the brand name come from?",
+          "options": [
+            "Domenico Dolce, named after his sister",
+            "Miuccia Prada, named after her childhood family nickname",
+            "Giorgio Armani, named after a Milanese street",
+            "Guccio Gucci, named after his daughter"
+          ],
+          "answer": 1,
+          "why": "Miu Miu was founded in 1993 in Milan by Miuccia Prada as her playful, rebellious sister maison to Prada, named after her own family nickname."
+        },
+        {
+          "section": "Product Knowledge",
+          "q": "Which global eyewear group manufactures and distributes Miu Miu Eyewear under license (since 2003, renewed through 2030)?",
+          "options": [
+            "Kering Eyewear",
+            "Marcolin",
+            "EssilorLuxottica",
+            "Safilo"
+          ],
+          "answer": 2,
+          "why": "Prada Group and EssilorLuxottica have partnered on Miu Miu eyewear since 2003, renewing their 10-year licensing agreement in December 2024 through 2030."
+        },
+        {
+          "section": "Product Knowledge",
+          "q": "What is Miu Miu's most recognizable temple craftsmanship signature on icons like MU 04ZSF and MU 01XV?",
+          "options": [
+            "A removable magnetic temple cap",
+            "A vertical stacked gold MIU MIU logo plaque integrated directly into the hinge",
+            "Hand-woven leather temple sleeves",
+            "A hidden folding bridge clasp"
+          ],
+          "answer": 1,
+          "why": "Miu Miu integrates its vertical stacked MIU MIU metallic logo directly into the hinge architecture, doubling as jewellery-like branding and Italian structural craft."
+        },
+        {
+          "section": "Product Knowledge",
+          "q": "In Miu Miu's EssilorLuxottica model numbering (e.g., 0MU 04ZSF vs 0MU 50ZV), what do 50-series numbers (50–56, A51S, B51S, C50S) indicate?",
+          "options": [
+            "Kids' frames only",
+            "Metal wire or rimless silhouettes (often with adjustable nose pads)",
+            "Clip-on magnetic frames",
+            "Discontinued archive stock"
+          ],
+          "answer": 1,
+          "why": "01–13 / A06 / B01–B13 / C01–C02 codes denote sculpted acetate frames, while 50–56 / A50–A56 / B51–B53 / C50–C51 denote lightweight metal wire or rimless silhouettes."
+        },
+        {
+          "section": "Product Knowledge",
+          "q": "What does a trailing 'F' or 'U' in a Miu Miu model code (such as MU 04ZSF, MU A06SF, MU 10ZVU) tell you on the sales floor?",
+          "options": [
+            "Folding travel frame",
+            "Alternate / Asian Low-Bridge Fit engineered to sit comfortably off the cheeks",
+            "Final clearance item",
+            "Flexible rubber sport frame"
+          ],
+          "answer": 1,
+          "why": "Suffix 'F' or 'U' denotes EssilorLuxottica's Alternate / Low-Bridge Fit — tailored nose bridge and pantoscopic tilt for Asian facial proportions."
+        },
+        {
+          "section": "Product Knowledge",
+          "q": "How many unique Miu Miu SKUs are verified across Better Vision Singapore & Malaysia as of December 2026?",
+          "options": [
+            "28 unique SKUs",
+            "36 unique SKUs",
+            "62 unique SKUs (2 Both SG & MY, 26 SG Only, 34 MY Only)",
+            "84 unique SKUs"
+          ],
+          "answer": 2,
+          "why": "After normalizing SG (28 SKUs / 28 pcs) and MY (36 SKUs / 37 pcs), Better Vision holds 62 unique Miu Miu SKUs: 2 exact overlaps in Both SG & MY, 26 SG Only, and 34 MY Only."
+        },
+        {
+          "section": "Product Knowledge",
+          "q": "Which TWO exact Miu Miu SKUs are stocked in BOTH Singapore and Malaysia?",
+          "options": [
+            "MU 01XV-1AB1O1-50 & MU A51S-5AK5S0-75",
+            "MU 04ZSF-1AB5S0-50 (SPP S$640 | MTG RM 2,100) & MU 50ZV-26C1O1-52 (SWG S$600 | MTG RM 1,780)",
+            "MU 02WVF-16K1O1-50 & MU 51ZV-1BC1O1-52",
+            "MU B13SF-16K08Z-52 & MU C01SF-16K80Q-54"
+          ],
+          "answer": 1,
+          "why": "The 2 cross-border shared SKUs are MU 04ZSF-1AB5S0-50 (Regard black oval sun: SPP S$640 / MTG RM 2,100) and MU 50ZV-26C1O1-52 (wire optical: SWG S$600 / MTG RM 1,780)."
+        },
+        {
+          "section": "Product Knowledge",
+          "q": "In Singapore, which outlets hold our 28 verified Miu Miu pieces, and what is the verified SGD RSP range?",
+          "options": [
+            "SPP Parkway Parade (27 pcs) & SWG Westgate (1 pc) · RSP S$530 – S$1,030",
+            "SCW Causeway Point (20 pcs) & SNP North Point (8 pcs) · RSP S$350 – S$750",
+            "SVC VivoCity (28 pcs) · RSP S$530 – S$1,030",
+            "STM Tampines Mall (14 pcs) & SWP Waterway Point (14 pcs) · RSP S$600 – S$1,200"
+          ],
+          "answer": 0,
+          "why": "Singapore stocks 27 pcs at SPP Parkway Parade and 1 pc at SWG Westgate (MU 50ZV-26C1O1-52), with verified RSP S$530 – S$1,030. (SVC VivoCity is permanently closed.)"
+        },
+        {
+          "section": "Product Knowledge",
+          "q": "In Malaysia, which flagship outlet holds all 36 SKUs / 37 verified Miu Miu pieces, and what is the verified RM RSP range?",
+          "options": [
+            "M1U 1 Utama · RM 990 – RM 1,890",
+            "MTG The Gardens Mall · RM 1,380 – RM 3,385",
+            "MAP Ampang Point · RM 1,500 – RM 2,900",
+            "MVC Sunway Velocity · RM 1,200 – RM 2,500"
+          ],
+          "answer": 1,
+          "why": "All 36 MY SKUs (37 pieces — MU 01WVF-08Q1O1-54 has 2 pcs) sit at MTG The Gardens Mall, with verified RSP RM 1,380 – RM 3,385."
+        },
+        {
+          "section": "Product Knowledge",
+          "q": "A customer says: 'I love the viral oval look, but why buy Miu Miu instead of Prada?' What is the winning response?",
+          "options": [
+            "Tell them Miu Miu is just a cheaper diffusion line of Prada",
+            "Position Prada as architectural poise and Miu Miu as Miuccia Prada's playful, rebellious sister maison — then show the vertical gold hinge plaque on MU 04ZSF",
+            "Offer an immediate 25% discount on Miu Miu",
+            "Tell them both brands are identical in design"
+          ],
+          "answer": 1,
+          "why": "Never position Miu Miu as 'cheaper Prada' — celebrate its distinct Milanese personality (playful, rebellious, fashion-forward) and iconic vertical gold hinge logo."
+        },
+        {
+          "section": "Product Knowledge",
+          "q": "A client hesitates at S$640 (SPP) or RM 2,100 (MTG) for MU 04ZSF sunglasses, asking 'Am I just paying for the logo?' What is the best consultation move?",
+          "options": [
+            "Agree that luxury is mostly paying for a logo",
+            "Turn the temple sideways to showcase the structural vertical gold hinge craft, sculpted Italian acetate bevels, and EssilorLuxottica build quality",
+            "Immediately switch them to an entry-level house brand",
+            "Offer a discount straight away to justify the retail price"
+          ],
+          "answer": 1,
+          "why": "Show tangible Italian craft (vertical hinge hardware + bevelled glossy acetate) and never lead with discounts or lead with discounts."
+        },
+        {
+          "section": "Product Knowledge",
+          "q": "What is Better Vision's three-step floor closing rhythm for Miu Miu Eyewear?",
+          "options": [
+            "DISCOUNT · COMPARE · RUSH",
+            "FEEL (hand frame first) · FRAME (match Regard Oval, 50-Series Wire, or Shield) · PAIR (add premium AR, fashion tint, or polarized Rx)",
+            "SPEC SHEET · PRICE TAG · WAIT",
+            "ONLINE SEARCH · PRICE MATCH · CHECKOUT"
+          ],
+          "answer": 1,
+          "why": "FEEL · FRAME · PAIR creates a luxury boutique experience: let tactile weight and gloss lead, match the right silhouette/fit, and complete the look with tailored Rx or tinted lenses."
+        }
+      ]
+    },
+    {
+      "slug": "moncler",
+      "name": "Moncler",
+      "subtitle": "Alpine Performance Meets Milanese Luxury (EssilorLuxottica)",
+      "availability": "Both SG & MY",
+      "stores": "SG: SPP (29 pcs) · MY: MTG (43 pcs at 30 Nov, 42 est.)",
+      "skus_summary": "70 unique SKUs (2 Both, 27 SG Only, 41 MY Only)",
+      "sg_rsp": "S$390 – S$750",
+      "my_rsp": "RM 1,120 – RM 2,460",
+      "slide_count": 26,
+      "slides": [
+        {
+          "index": 1,
+          "image": "slides/moncler/slide-01.webp",
+          "notes": "SPEAKER NOTES — SLIDE 1 (COVER)\n• Welcome to the Better Vision Singapore & Malaysia Moncler Eyewear Interactive Staff Training.\n• Official Source: EssilorLuxottica Leonardo 'Moncler At a Glance' (CO103952) + verified BV SG (SPP, 12 Dec 2026) and BV MY (MTG, 30 Nov 2026 + Dec POS cross-check) stock data.\n• Tip: Run in Slide Show mode — every navigation tab, Hub tile, and Roleplay button is clickable."
+        },
+        {
+          "index": 2,
+          "image": "slides/moncler/slide-02.webp",
+          "notes": "SPEAKER NOTES — SLIDE 2 (INTERACTIVE JUMP HUB)\n• Use this Hub to jump directly to any module during morning huddles or 1-on-1 counter coaching.\n• Every slide also carries the persistent top navigation bar (HOME · HERITAGE · CRAFT · FILM · STOCK · LOOKBOOK · ROLEPLAY)."
+        },
+        {
+          "index": 3,
+          "image": "slides/moncler/slide-03.webp",
+          "notes": "SPEAKER NOTES — SLIDE 3 (HERITAGE MILESTONES — OFFICIAL LEONARDO NARRATIVE)\n• Moncler was born in 1952 in Monestier-de-Clermont, near Grenoble in France, with a focus on sportswear for the mountains (the name 'Moncler' is an abbreviation of Monestier-de-Clermont).\n• In 1968, Moncler became the official supplier to the French downhill ski team for the Grenoble Winter Olympic Games, a position it held until 1972. That milestone inspired the iconic cockerel emblem added to the Moncler patch.\n• In 2024, the exclusive licensing agreement with EssilorLuxottica began (effective Jan 2024, first FW24 collection Sept 2024), uniting Moncler's alpine luxury codes with EssilorLuxottica's optical and sun engineering.\n• Categories: Men's, Women's, Children's, Accessories, Optical, and Sunglasses."
+        },
+        {
+          "index": 4,
+          "image": "slides/moncler/slide-04.webp",
+          "notes": "SPEAKER NOTES — SLIDE 4 (BRAND DNA, CONVERSATION STARTERS & SELLING TIPS)\n• Official Leonardo Brand Values: Be warm | Create and protect tomorrow | Push for higher peaks | One house, all voices | Embrace crazy.\n• Conversation Starter: 'Born in the mountains, living in the city' embodies a philosophy aimed at creating unique, high-quality, versatile products. Tradition and uniqueness are the hallmarks of Moncler, which is increasingly integrating environmental and social responsibility into its business model.\n• Official Selling Tips:\n  1) Moncler products are designed to unleash the extraordinary potential within everyone.\n  2) Versatile lines true to DNA — combining sport and luxury.\n  3) Combines style with constant technical research.\n• Cultural Proof: Admired across art, design, music, sports, and cinema — including Alicia Keys, Anne Hathaway, and Pharrell Williams."
+        },
+        {
+          "index": 5,
+          "image": "slides/moncler/slide-05.webp",
+          "notes": "SPEAKER NOTES — SLIDE 5 (LOGO HISTORY & COUNTER HANDOVER)\n• Official Leonardo Logo Evolution:\n  - Moncler celebrates its French heritage with iconic blue, white, and red tricolour stripes.\n  - In 1968, Moncler became the official supplier to the French downhill ski team at the Grenoble Olympic Games (through 1972), adding the cockerel — an ancient symbol of France.\n  - Today's bell-shaped patch combines two emblems: the capital 'M' in red and blue (symbolizing the mountain shape and French flag) + the cockerel.\n• Counter Tip: Turn the frame slightly as you hand it to the guest so their thumb naturally feels the embossed bell-shaped crest on the temple."
+        },
+        {
+          "index": 6,
+          "image": "slides/moncler/slide-06.webp",
+          "notes": "SPEAKER NOTES — SLIDE 6 (MACRO CRAFTSMANSHIP 1/2)\n• Show, don't lecture: hand the frame to the customer and point to two physical proofs of luxury:\n  1) The sculpted acetate temple — subtly echoing the plush contour of Moncler's iconic down-filled quilted jackets while staying lightweight for all-day city wear.\n  2) The embossed bell-shaped Moncler cockerel crest paired with multi-barrel hinge hardware — clean tension when opening and closing."
+        },
+        {
+          "index": 7,
+          "image": "slides/moncler/slide-07.webp",
+          "notes": "SPEAKER NOTES — SLIDE 7 (MACRO CRAFTSMANSHIP 2/2)\n• Macro 03 (Alpine Shield & Sun): Highlight the wrap-inspired coverage born from mountain snow glare — translates directly to harsh equatorial sun in Singapore and Kuala Lumpur.\n• Macro 04 (Titanium Bridge): Point out our 'T' and 'TD' titanium SKUs (ME1007TD, ME1016TD, ME1018TD, ME1019T, ME4011T, ME4020T) — corrosion-resistant, featherlight, and customizable nose pads for low-bridge comfort."
+        },
+        {
+          "index": 8,
+          "image": "slides/moncler/slide-08.webp",
+          "notes": "SPEAKER NOTES — SLIDE 8 (CAMPAIGN FILM)\n• Embedded natively in this .pptx (ppt/media/media1.mp4 — 1280x720 H.264, 42s, 5.24 MB, stereo AAC 128k with warm alpine ambient background music normalized to -16 LUFS).\n• Official Moncler YouTube Channel fallback: https://www.youtube.com/user/MonclerOfficial (also see #MonclerLunettes SS26 shorts: 'Reframed clarity', 'Every angle refined', 'A study in form').\n• Debrief prompt: Ask each stylist to name one visual cue from the film they can mention in a 10-second counter opener."
+        },
+        {
+          "index": 9,
+          "image": "slides/moncler/slide-09.webp",
+          "notes": "SPEAKER NOTES — SLIDE 9 (INVENTORY BASES & CURRENCY DISCIPLINE)\n• STRICT RULE: Never combine SGD and RM figures. Never quote supplier pricing to customers or in training decks.\n• Singapore: All 29 Moncler SKUs (29 units) sit exclusively at SPP (Parkway Parade). Snapshot date: 12 Dec 2026. Checked against SG POS 13–19 Dec 2026: 0 Moncler sales.\n• Malaysia: All 43 Moncler SKUs (43 units as of 30 Nov 2026) sit exclusively at MTG (The Gardens Mall). Checked against MY POS 1–19 Dec 2026: 1 unit sold on 11 Dec 2026 — ME4004-10013C-57 (Inv MTG26-001063, RSP RM 1,980, Net RM 990), leaving 42 estimated units.\n• Shared SKUs across BOTH SG & MY (2): ME1015-1016-53 (Optical) and ME1016TD-1026-49 (Titanium Optical)."
+        },
+        {
+          "index": 10,
+          "image": "slides/moncler/slide-10.webp",
+          "notes": "SPEAKER NOTES — SLIDE 10 (MODEL & POS DECODER)\n• Every Moncler SKU in this deck is normalized to its official EssilorLuxottica 'ME' model code.\n• Example: SG 'MOCF1016TD-1026-49' and MY 'MCR-1016TD-49-1026' are the exact same frame: ME1016TD-1026-49.\n• Suffixes to remember at the fitting table: 'F' & 'D' = Low-Bridge / Asian-friendly fit; 'T' / 'TD' = Titanium; 'U' = Universal fit."
+        },
+        {
+          "index": 11,
+          "image": "slides/moncler/slide-11.webp",
+          "notes": "SPEAKER NOTES — SLIDE 11 (LOOKBOOK 1/9 · SHARED HEROES & SG OPTICAL)\n• ME1015-1016-53 [Both SG & MY] SG:MOCF1015-1016-53 (S$530) | MY:MCR-1015-53-1016 (Check POS)\n• ME1016TD-1026-49 [Both SG & MY] SG:MOCF1016TD-1026-49 (S$600) | MY:MCR-1016TD-49-1026 (Check POS)\n• ME1007TD-1007-51 [SG Only] SG:MOCF1007TD-1007-51 (S$600) | MY:- (Check POS)\n• ME1015-1024-53 [SG Only] SG:MOCF1015-1024-53 (S$530) | MY:- (Check POS)\n• ME2010F-3001-54 [SG Only] SG:MOCF2010F-3001-54 (S$630) | MY:- (Check POS)\n• ME2010F-3009-54 [SG Only] SG:MOCF2010F-3009-54 (S$630) | MY:- (Check POS)\n• ME2013D-3001-53 [SG Only] SG:MOCF2013D-3001-53 (S$470) | MY:- (Check POS)\n• ME2026F-3004-52 [SG Only] SG:MOCF2026F-3004-52 (S$500) | MY:- (Check POS)"
+        },
+        {
+          "index": 12,
+          "image": "slides/moncler/slide-12.webp",
+          "notes": "SPEAKER NOTES — SLIDE 12 (LOOKBOOK 2/9 · SG ONLY OPTICAL (SPP))\n• ME2026F-3020-52 [SG Only] SG:MOCF2026F-3020-52 (S$500) | MY:- (Check POS)\n• ME2027F-3001-55 [SG Only] SG:MOCF2027F-3001-55 (S$390) | MY:- (Check POS)\n• ME2027F-3017-55 [SG Only] SG:MOCF2027F-3017-55 (S$390) | MY:- (Check POS)\n• ME2028F-3044-51 [SG Only] SG:MOCF2028F-3044-51 (S$390) | MY:- (Check POS)\n• ME2029D-3002-50 [SG Only] SG:MOCF2029D-3002-50 (S$390) | MY:- (Check POS)\n• ME2029D-3047-50 [SG Only] SG:MOCF2029D-3047-50 (S$390) | MY:- (Check POS)\n• ME2030D-3001-49 [SG Only] SG:MOCF2030D-3001-49 (S$530) | MY:- (Check POS)\n• ME2030D-3003-49 [SG Only] SG:MOCF2030D-3003-49 (S$530) | MY:- (Check POS)"
+        },
+        {
+          "index": 13,
+          "image": "slides/moncler/slide-13.webp",
+          "notes": "SPEAKER NOTES — SLIDE 13 (LOOKBOOK 3/9 · SG OPTICAL & SG SUN (SPP))\n• ME2031F-3001-52 [SG Only] SG:MOCF2031F-3001-52 (S$530) | MY:- (Check POS)\n• ME2031F-3009-52 [SG Only] SG:MOCF2031F-3009-52 (S$530) | MY:- (Check POS)\n• ME3005U-5006-51 [SG Only] SG:MOCF3005U-5006-51 (S$390) | MY:- (Check POS)\n• ME3005U-5044-51 [SG Only] SG:MOCF3005U-5044-51 (S$390) | MY:- (Check POS)\n• ME3006U-5012-49 [SG Only] SG:MOCF3006U-5012-49 (S$390) | MY:- (Check POS)\n• ME4016-100313-50 [SG Only] SG:MOCS4016-100313-50 (S$600) | MY:- (Check POS)\n• ME4017-10047I-55 [SG Only] SG:MOCS4017-10047I-55 (S$640) | MY:- (Check POS)\n• ME4017-101687-55 [SG Only] SG:MOCS4017-101687-55 (S$640) | MY:- (Check POS)"
+        },
+        {
+          "index": 14,
+          "image": "slides/moncler/slide-14.webp",
+          "notes": "SPEAKER NOTES — SLIDE 14 (LOOKBOOK 4/9 · SG SUN & MY OPTICAL)\n• ME6002D-300987-54 [SG Only] SG:MOCS6002D-300987-54 (S$750) | MY:- (Check POS)\n• ME6024F-304780-56 [SG Only] SG:MOCS6024F-304780-56 (S$420) | MY:- (Check POS)\n• ME6025U-300187-59 [SG Only] SG:MOCS6025U-300187-59 (S$420) | MY:- (Check POS)\n• ME6026F-30037I-54 [SG Only] SG:MOCS6026F-30037I-54 (S$420) | MY:- (Check POS)\n• ME8019U-500687-42 [SG Only] SG:MOCS8019U-500687-42 (S$460) | MY:- (Check POS)\n• ME1001D-1012-53 [MY Only] SG:- (-) | MY:MCR-1001D-53-1012 (RM 1880)\n• ME1004-1002-56 [MY Only] SG:- (-) | MY:MCR-1004-56-1002 (RM 1580)\n• ME1009-1007-55 [MY Only] SG:- (-) | MY:MCR-1009-55-1007 (RM 1580)"
+        },
+        {
+          "index": 15,
+          "image": "slides/moncler/slide-15.webp",
+          "notes": "SPEAKER NOTES — SLIDE 15 (LOOKBOOK 5/9 · MY ONLY OPTICAL (MTG))\n• ME1018TD-1005-51 [MY Only] SG:- (-) | MY:MCR-1018TD-51-1005 (Check POS)\n• ME1019T-1001-52 [MY Only] SG:- (-) | MY:MCR-1019T-52-1001 (Check POS)\n• ME2011D-3008-48 [MY Only] SG:- (-) | MY:MCR-2011D-48-3008 (RM 1880)\n• ME2013D-3002-51 [MY Only] SG:- (-) | MY:MCR-2013D-51-3002 (RM 1370)\n• ME2013D-3020-53 [MY Only] SG:- (-) | MY:MCR-2013D-53-3020 (RM 1370)\n• ME2015F-3002-50 [MY Only] SG:- (-) | MY:MCR-2015F-50-3002 (RM 1680)\n• ME2016F-3002-53 [MY Only] SG:- (-) | MY:MCR-2016F-53-3002 (RM 1680)\n• ME2021D-3034-48 [MY Only] SG:- (-) | MY:MCR-2021D-48-3034 (Check POS)"
+        },
+        {
+          "index": 16,
+          "image": "slides/moncler/slide-16.webp",
+          "notes": "SPEAKER NOTES — SLIDE 16 (LOOKBOOK 6/9 · MY ONLY OPTICAL (MTG))\n• ME2024U-3001-52 [MY Only] SG:- (-) | MY:MCR-2024U-52-3001 (RM 1120)\n• ME2025U-3001-55 [MY Only] SG:- (-) | MY:SMCR-2025U-55-3001 (RM 1480)\n• ME2030D-3040-49 [MY Only] SG:- (-) | MY:MCR-2030D-49-3040 (RM 1580)\n• ME2031F-3038-52 [MY Only] SG:- (-) | MY:MCR-2031F-52-3038 (RM 1580)\n• ME2033F-3001-54 [MY Only] SG:- (-) | MY:MCR-2033F-54-3001 (Check POS)\n• ME2034U-3051-53 [MY Only] SG:- (-) | MY:MCR-2034U-53-3051 (Check POS)\n• ME2035U-3002-56 [MY Only] SG:- (-) | MY:MCR-2035U-56-3002 (Check POS)\n• ME2036F-3001-56 [MY Only] SG:- (-) | MY:MCR-2036F-56-3001 (Check POS)"
+        },
+        {
+          "index": 17,
+          "image": "slides/moncler/slide-17.webp",
+          "notes": "SPEAKER NOTES — SLIDE 17 (LOOKBOOK 7/9 · MY OPTICAL & MY SUN (MTG))\n• ME3005U-5012-51 [MY Only] SG:- (-) | MY:MCR-3005U-51-5012 (Check POS)\n• ME3006U-5042-49 [MY Only] SG:- (-) | MY:MCR-3006U-49-5042 (RM 1120)\n• ME4002-100213-58 [MY Only] SG:- (-) | MY:MCR-4002-58-100213 (Check POS)\n• ME4002-10037J-58 [MY Only] SG:- (-) | MY:MCR-4002-58-10037J (Check POS)\n• ME4004-10013C-57 [MY Only] SG:- (-) | MY:MCR-4004-57-10013C (RM 1980) | SOLD 1 unit at MTG on 11 Dec 2026 (Inv MTG26-001063, RSP RM 1,980, Net RM 990) — verify live stock (0 est. remaining)\n• ME4008-101687-74 [MY Only] SG:- (-) | MY:MCR-4008-74-101687 (Check POS)\n• ME4011T-101687-45 [MY Only] SG:- (-) | MY:MCR-4011T-45-101687 (RM 2220)\n• ME4016-100187-50 [MY Only] SG:- (-) | MY:SMCR-4016-50-100187 (Check POS)"
+        },
+        {
+          "index": 18,
+          "image": "slides/moncler/slide-18.webp",
+          "notes": "SPEAKER NOTES — SLIDE 18 (LOOKBOOK 8/9 · MY ONLY SUNGLASSES (MTG))\n• ME4018-100175-56 [MY Only] SG:- (-) | MY:MCR-4018-56-100175 (Check POS)\n• ME4020T-10277J-63 [MY Only] SG:- (-) | MY:MCR-4020T-63-10277J (Check POS)\n• ME6003F-300187-48 [MY Only] SG:- (-) | MY:MCR-6003F-48-300187 (Check POS)\n• ME6007U-300273-54 [MY Only] SG:- (-) | MY:MCR-6007U-54-300273 (RM 2460)\n• ME6011D-300187-49 [MY Only] SG:- (-) | MY:MCR-6011D-49-300187 (Check POS)\n• ME6020U-30018G-56 [MY Only] SG:- (-) | MY:SMCR-6020U-56-30018G (Check POS)\n• ME6023F-300187-52 [MY Only] SG:- (-) | MY:MCR-6023F-52-300187 (Check POS)\n• ME6025U-304382-59 [MY Only] SG:- (-) | MY:MCR-6025U-59-304382 (RM 1380)"
+        },
+        {
+          "index": 19,
+          "image": "slides/moncler/slide-19.webp",
+          "notes": "SPEAKER NOTES — SLIDE 19 (LOOKBOOK 9/9 · MY ONLY SUNGLASSES (MTG))\n• ME6027D-300974-50 [MY Only] SG:- (-) | MY:MCR-6027D-50-300974 (RM 1980)\n• ME6028F-300173-60 [MY Only] SG:- (-) | MY:MCR-6028F-60-300173 (Check POS)\n• ME6030F-300187-58 [MY Only] SG:- (-) | MY:MCR-6030F-58-300187 (Check POS)\n• ME6031U-300280-58 [MY Only] SG:- (-) | MY:MCR-6031U-58-300280 (Check POS)\n• ME6033U-300188-62 [MY Only] SG:- (-) | MY:MCR-6033U-62-300188 (Check POS)\n• ME8011U-50066G-62 [MY Only] SG:- (-) | MY:MCR-8011U-62-50066G (Check POS)"
+        },
+        {
+          "index": 20,
+          "image": "slides/moncler/slide-20.webp",
+          "notes": "SPEAKER NOTES — SLIDE 20 (CHALLENGE 01 OF 03 PROMPT)\n• Read the customer prompt aloud, wait 5 seconds for team responses, then click 'REVEAL WINNING LINE →' to jump to Slide 21."
+        },
+        {
+          "index": 21,
+          "image": "slides/moncler/slide-21.webp",
+          "notes": "SPEAKER NOTES — SLIDE 21 (CHALLENGE 01 OF 03 REVEAL)\n• Full Roleplay 1 Script: Never defend winter jackets — pivot immediately to Moncler's official Leonardo motto ('Born in the mountains, living in the city') and technical research pillar. Put ME1016TD or ME1015 directly in their hand."
+        },
+        {
+          "index": 22,
+          "image": "slides/moncler/slide-22.webp",
+          "notes": "SPEAKER NOTES — SLIDE 22 (CHALLENGE 02 OF 03 PROMPT)\n• Read the customer prompt aloud, wait 5 seconds for team responses, then click 'REVEAL WINNING LINE →' to jump to Slide 23."
+        },
+        {
+          "index": 23,
+          "image": "slides/moncler/slide-23.webp",
+          "notes": "SPEAKER NOTES — SLIDE 23 (CHALLENGE 02 OF 03 REVEAL)\n• Full Roleplay 2 Script: Better Vision carries extensive Low-Bridge Fit ('F'/'D') and Titanium ('T'/'TD') Moncler SKUs across SPP and MTG. Always let the customer feel the zero-slip bridge height immediately."
+        },
+        {
+          "index": 24,
+          "image": "slides/moncler/slide-24.webp",
+          "notes": "SPEAKER NOTES — SLIDE 24 (CHALLENGE 03 OF 03 PROMPT)\n• Read the customer prompt aloud, wait 5 seconds for team responses, then click 'REVEAL WINNING LINE →' to jump to Slide 25."
+        },
+        {
+          "index": 25,
+          "image": "slides/moncler/slide-25.webp",
+          "notes": "SPEAKER NOTES — SLIDE 25 (CHALLENGE 03 OF 03 REVEAL)\n• Full Roleplay 3 Script: Always check live Frontwave POS before promising a single-unit luxury SKU. Never add or blend SGD and RM figures, and never reveal supplier pricing."
+        },
+        {
+          "index": 26,
+          "image": "slides/moncler/slide-26.webp",
+          "notes": "SPEAKER NOTES — SLIDE 26 (QUIZ & CLOSING)\n• Distribute the 12-question Moncler Eyewear Staff Quiz (prepared in moncler_staff_quiz.json for live Page publishing).\n• Covers: 1952 Grenoble founding, 1968 Olympic cockerel logo, 2024 EssilorLuxottica licence, 5 brand values, celebrities, SPP vs MTG stock codes, 11 Dec MTG sale check, and counter objections."
+        }
+      ],
+      "videos": [
+        "moncler_video_1.mp4"
+      ],
+      "pass_mark": 10,
+      "quiz": [
+        {
+          "section": "Heritage",
+          "q": "In what year and location was Moncler founded?",
+          "options": [
+            "1952 in Monestier-de-Clermont, near Grenoble, France",
+            "1968 in Milan, Italy",
+            "1941 in New York, United States",
+            "1972 in Chamonix, Switzerland"
+          ],
+          "answer": 0,
+          "why": "Moncler was born in 1952 in Monestier-de-Clermont, near Grenoble, France, with a focus on mountain sportswear (the brand name abbreviates the village name)."
+        },
+        {
+          "section": "Heritage & Licence",
+          "q": "When did Moncler's exclusive eyewear licensing agreement with EssilorLuxottica begin?",
+          "options": [
+            "2003",
+            "2015",
+            "2024",
+            "2026"
+          ],
+          "answer": 2,
+          "why": "Per official EssilorLuxottica Leonardo materials, the exclusive licensing agreement with EssilorLuxottica began in 2024 (with the debut Fall-Winter 2024 collection)."
+        },
+        {
+          "section": "Brand Motto",
+          "q": "Which official Moncler motto should staff use as a conversation starter at the counter?",
+          "options": [
+            "Luxury without compromise",
+            "Born in the mountains, living in the city",
+            "Always forward from peak to street",
+            "Alpine precision since 1968"
+          ],
+          "answer": 1,
+          "why": "Moncler's official motto in Leonardo is 'Born in the mountains, living in the city' — capturing its blend of alpine performance heritage and versatile urban luxury."
+        },
+        {
+          "section": "Logo & Brand Codes",
+          "q": "Why was the cockerel emblem added to Moncler's logo in 1968?",
+          "options": [
+            "To mark the opening of Moncler's first Milan flagship",
+            "Because Moncler became the official supplier to the French downhill ski team at the 1968 Grenoble Winter Olympics",
+            "To celebrate its first titanium eyewear capsule",
+            "To honour the founder's family crest in Paris"
+          ],
+          "answer": 1,
+          "why": "From 1968 to 1972, Moncler was the official supplier to the French downhill ski team for the Grenoble Olympic Games, inspiring the addition of the cockerel (an ancient symbol of France) alongside the red-and-blue mountain 'M'."
+        },
+        {
+          "section": "Brand Values",
+          "q": "Which of the following is NOT one of Moncler's five official Leonardo brand values?",
+          "options": [
+            "Be warm",
+            "Push for higher peaks",
+            "Embrace crazy",
+            "Quiet minimalism first"
+          ],
+          "answer": 3,
+          "why": "Moncler's five official brand values are: Be warm | Create and protect tomorrow | Push for higher peaks | One house, all voices | Embrace crazy."
+        },
+        {
+          "section": "Cultural Community",
+          "q": "Which three celebrities are specifically named in EssilorLuxottica Leonardo's 'Moncler At a Glance' guide?",
+          "options": [
+            "Alicia Keys, Anne Hathaway, and Pharrell Williams",
+            "Rihanna, Brad Pitt, and Zendaya",
+            "Jake Gyllenhaal, Margot Robbie, and Timothée Chalamet",
+            "Madonna, Kate Moss, and David Beckham"
+          ],
+          "answer": 0,
+          "why": "The official Leonardo Moncler At a Glance guide specifically highlights Alicia Keys, Anne Hathaway, and Pharrell Williams as admirers of the brand."
+        },
+        {
+          "section": "SG & MY Store Allocation",
+          "q": "Which open Better Vision outlets currently hold Moncler Eyewear stock across Singapore and Malaysia?",
+          "options": [
+            "SCW (Causeway Point) in SG and M1U (1 Utama) in MY",
+            "SPP (Parkway Parade) in SG and MTG (The Gardens Mall) in MY",
+            "SNP (North Point) in SG and MVC (Sunway Velocity) in MY",
+            "SWG (Westgate) in SG and MAP (Ampang Point) in MY"
+          ],
+          "answer": 1,
+          "why": "Verified Dec 2026 stock data confirms all 29 SG Moncler SKUs are at SPP (Parkway Parade) and all 43 MY Moncler SKUs (30 Nov snapshot) are at MTG (The Gardens Mall)."
+        },
+        {
+          "section": "Inventory & Overlap",
+          "q": "How many unique Moncler SKUs are stocked across Better Vision SG & MY combined, and which two SKUs are shared in BOTH countries?",
+          "options": [
+            "72 unique SKUs; shared: ME2010F-3001-54 & ME6002D-300987-54",
+            "70 unique SKUs; shared: ME1015-1016-53 & ME1016TD-1026-49",
+            "52 unique SKUs; shared: ME2026F-3004-52 & ME4016-100313-50",
+            "43 unique SKUs; zero overlap between SG and MY"
+          ],
+          "answer": 1,
+          "why": "Across SPP (29 SKUs) and MTG (43 SKUs), there are 70 unique normalized ME SKUs (52 models): 2 shared in Both SG & MY (ME1015-1016-53 and ME1016TD-1026-49), 27 SG Only, and 41 MY Only."
+        },
+        {
+          "section": "POS & Model Decoder",
+          "q": "A customer loves Moncler acetate but worries European frames slide down their nose in humid weather. Which Moncler model suffixes should you pull first?",
+          "options": [
+            "'F' and 'D' (Low-Bridge / Asian-friendly fit) and 'TD' (Titanium with adjustable nose pads)",
+            "Only 'U' (Universal) oversized shields",
+            "Only rimless 59mm metal sunglasses",
+            "Suffixes only indicate lens tint colour and do not affect fit"
+          ],
+          "answer": 0,
+          "why": "Moncler 'F' and 'D' models are designed with Low-Bridge Fit geometry, and 'TD' models pair featherlight titanium with adjustable nose pads — ideal for tropical SG & MY comfort."
+        },
+        {
+          "section": "Live Stock Verification",
+          "q": "A VIP at MTG (The Gardens Mall) asks for Moncler sunglasses ME4004-10013C-57 (MCR-4004-57-10013C). What must you know before promising it?",
+          "options": [
+            "It is in stock at SPP in Singapore for S$390",
+            "1 unit was sold at MTG on 11 Dec 2026 (RSP RM 1,980) — verify live POS first as estimated stock is now 0, and pivot to in-stock MTG titanium/shield icons",
+            "It is a children's optical frame, not sunglasses",
+            "MTG never carries Moncler sunglasses"
+          ],
+          "answer": 1,
+          "why": "MY POS records show 1 unit of ME4004-10013C-57 (SG001511) sold at MTG on 11 Dec 2026 (Inv MTG26-001063, RSP RM 1,980). Always verify live POS before promising a single-unit luxury SKU and pivot smoothly to in-stock alternatives like ME4011T, ME4020T, or ME6033U."
+        },
+        {
+          "section": "Pricing & Compliance",
+          "q": "What is the verified Singapore Retail Selling Price (RSP, incl. 9% GST) range for Moncler Optical Frames and Sunglasses at SPP?",
+          "options": [
+            "Optical S$190–S$290; Sunglasses S$250–S$350",
+            "Optical S$390–S$630; Sunglasses S$420–S$750",
+            "Optical S$650–S$990; Sunglasses S$800–S$1,200",
+            "Always quote SGD and RM added together as one regional total"
+          ],
+          "answer": 1,
+          "why": "At SPP (12 Dec 2026 snapshot, incl. 9% GST), Moncler Optical frames range S$390–S$630 and Sunglasses range S$420–S$750. Quote each country's RSP separately; never add SGD and RM together."
+        },
+        {
+          "section": "Objection Handling",
+          "q": "A customer says: 'I thought Moncler only makes winter puffer jackets — why buy their glasses here?' What is the strongest counter response?",
+          "options": [
+            "Offer an immediate 50% discount so they don't walk away",
+            "Agree that Moncler is mostly for ski holidays and switch them to another brand",
+            "Share the motto 'Born in the mountains, living in the city', highlight the 2024 EssilorLuxottica technical partnership, and place a featherlight Titanium (TD) or Low-Bridge (F/D) frame in their hand",
+            "Dismiss the question and move straight to the price tag"
+          ],
+          "answer": 2,
+          "why": "Anchor on Moncler's official 'Born in the mountains, living in the city' philosophy + 2024 EssilorLuxottica engineering, and let the tactile weight and Low-Bridge / Titanium fit close the conversation."
+        }
+      ]
+    },
+    {
+      "slug": "chanel",
+      "name": "Chanel",
+      "subtitle": "Parisian Haute Couture Eyewear · MY Flagship Exclusive",
+      "availability": "MY Exclusive (0 SG SKUs)",
+      "stores": "MY: MTG (The Gardens Mall, 103 SKUs / 109 pcs) · SG: 0 SKUs",
+      "skus_summary": "103 unique SKUs / 109 pcs (46 Optical, 57 Sun)",
+      "sg_rsp": "Not carried in SG",
+      "my_rsp": "RM 1,479 – RM 6,699",
+      "slide_count": 31,
+      "slides": [
+        {
+          "index": 1,
+          "image": "slides/chanel/slide-01.webp",
+          "notes": "WELCOME TO CHANEL EYEWEAR STAFF TRAINING (GROUP EDITION — DEC 2026).\n• Distribution Basis: Chanel Eyewear is strictly Malaysia-exclusive within Better Vision Group, stocked solely at MTG (The Gardens Mall, Kuala Lumpur). Singapore holds 0 SKUs.\n• Inventory Basis: 103 unique SKUs / 109 pcs as of 30 Nov 2026 (46 Optical SKUs / 48 pcs; 57 Sunglasses SKUs / 61 pcs), cross-checked against Dec 1–19 MY Frontwave POS sales (5 sold, 1 exchange return = 4 net pcs sold, RM 9,486 net invoiced).\n• How to use this deck: Click 'ENTER INTERACTIVE TRAINING HUB' or use the top navigation bar on any slide to jump directly to Heritage, Macro Craft, Campaign Film, Inventory, 103-SKU Lookbook, or Interactive Roleplay Challenges."
+        },
+        {
+          "index": 2,
+          "image": "slides/chanel/slide-02.webp",
+          "notes": "INTERACTIVE JUMP HUB — FACILITATOR GUIDE:\n• Use this slide as your live training anchor in Slide Show mode. Every tile and every top navigation tab is hyperlinked.\n• Recommended 30-minute store briefing flow: 01 Heritage (3 min) → 02 Macro Craft (5 min) → 03 Campaign Film (2 min) → 04 MTG Inventory & Dec POS (5 min) → 05 Lookbook spot-checks (5 min) → 06 Roleplay Lab (10 min) → 12-Question Certification Quiz."
+        },
+        {
+          "index": 3,
+          "image": "slides/chanel/slide-03.webp",
+          "notes": "FULL HERITAGE NARRATIVE (SPEAKER NOTES):\n• 1910 Paris: Gabrielle 'Coco' Chanel opened her first millinery boutique at 21 Rue Cambon in Paris, before establishing her iconic couture house at 31 Rue Cambon in 1918. She liberated women's fashion with timeless black, tweed, jersey, pearls, and the quilted 2.55 handbag.\n• 1999 Eyewear Partnership: Chanel launched its luxury eyewear line in 1999 through a long-term exclusive design and manufacturing partnership with Luxottica (now EssilorLuxottica), translating Chanel's Parisian couture codes into precision Italian eyewear.\n• Italian Craftsmanship: Every authentic Chanel optical frame and sunglass at Better Vision MTG is crafted in Italy (stamped 'MADE IN ITALY' on the inner temple) using high-density cellulose acetate, hand-braided lambskin chains, luminous glass pearls, and custom-engineered hinges.\n• Why this matters on the sales floor: Clients aren't buying a seasonal logo frame — they are buying wearable Parisian haute couture codes with enduring resale and heirloom appeal."
+        },
+        {
+          "index": 4,
+          "image": "slides/chanel/slide-04.webp",
+          "notes": "MODEL SUFFIX DECODER FOR STAFF (SPEAKER NOTES):\nTeach staff to read Chanel model codes at a glance — it builds instant authority with VIP clients:\n• 3xxx = Acetate Optical Frame | 2xxx = Metal Optical Frame\n• 5xxx = Acetate Sunglasses | 4xxx = Metal Sunglasses | 6xxx = Shield/Nylon/Special Sunglasses\n• 'Q' (e.g. CH5536QA, CH3408QA, CH2223Q) = Quilted matelassé or lambskin-interlaced leather chain motif inspired by the 1955 2.55 handbag.\n• 'H' (e.g. CH5480HA, CH3499HA, CH2228H) = Glass Pearl ('Perle') embellishment echoing Coco Chanel's signature pearl sautoirs.\n• 'B' (e.g. CH5422BA, CH5562BA, CH5564BA) = Bijou / Crystal pavé jewelry detailing.\n• 'A' (e.g. CH3475A, CH5553A) = Asian / Alternate Low-Bridge Fit (taller built-in nose pads and gentler pantoscopic tilt so frames sit cleanly off higher cheekbones — a huge comfort win for Malaysian and Singaporean clients!)."
+        },
+        {
+          "index": 5,
+          "image": "slides/chanel/slide-05.webp",
+          "notes": "MACRO STUDIO PART 1 — TACTILE SELLING CUES (SPEAKER NOTES):\n• Left (CH5518A · RM 4,329): Turn the temple sideways under boutique lighting before handing it over. Point out the gold-rimmed enamel heart framing the interlocking CC, the solid multi-barrel hinge, and the crisp 'MADE IN ITALY' inner temple stamp.\n• Right (CH5536QA · RM 4,279): Invite the client to gently feel the three-row metal chain interlaced with genuine leather straps — the exact tactile DNA of Chanel's iconic 2.55 and Classic Flap handbags. Note the 'POLARIZED' stamp inside the temple for glare-free tropical driving in Malaysia."
+        },
+        {
+          "index": 6,
+          "image": "slides/chanel/slide-06.webp",
+          "notes": "MACRO STUDIO PART 2 — TACTILE SELLING CUES (SPEAKER NOTES):\n• Left (CH5480HA · RM 2,909): Each luminous glass pearl is individually bezel-set along the front endpiece, echoing Coco Chanel's famous pearl necklaces while staying completely smooth against hair and scarves.\n• Right (CH5553A · RM 6,699 — our highest-RSP piece at MTG): Notice the deep hand-tumbled acetate bevels, the crisp '© CHANEL POLARIZED' laser etching in the upper lens corner, and the detachable leather-woven gold chain that doubles as jewelry."
+        },
+        {
+          "index": 7,
+          "image": "slides/chanel/slide-07.webp",
+          "notes": "OFFICIAL CAMPAIGN FILM — CHANEL FALL-WINTER 2026 EYEWEAR:\n• Director / Photographer: Craig McDean, featuring Bhavitha Mandava, Awar Odhiang, and Anne Vyalitsyna.\n• Key Visual Takeaway for Staff: Notice the quiet confidence, expressive cat-eye silhouettes, sculpted black & tortoise acetates, and warm gold double-C accents. Chanel luxury never shouts — match this calm, editorial posture on the sales floor.\n• Technical Note: Native embedded MP4 (1280x720 H.264 + 48kHz stereo AAC original campaign music soundtrack, mean volume -11.7 dB). Click directly on the video frame in PowerPoint Slide Show mode to play with sound."
+        },
+        {
+          "index": 8,
+          "image": "slides/chanel/slide-08.webp",
+          "notes": "VERIFIED GROUP INVENTORY BASIS (SPEAKER NOTES):\n• Singapore (0 SKUs): Verified 0 Chanel Eyewear SKUs in /workspace/bv-inventory/working/sg/sg_inv_compare_sell_2026-12-12.xlsx across all 7 open SG stores (SCW Causeway Point, SNP Northpoint, SNS Novena Square, STM Tampines Mall, SPP Parkway Parade, SWG Westgate, SWP Waterway Point — note SVC VivoCity is closed).\n• Malaysia (103 unique SKUs / 109 pcs): Verified in inventory_raw.xlsx (STOCK BALANCE as of 30 Nov 2026), 100% located at MTG (The Gardens Mall, Kuala Lumpur). Zero stock at M1U, MAP, MVC, MSP, or MHQ.\n• Optical Frames: 46 unique SKUs / 48 pcs, MY RSP RM 1,479 – RM 6,509.\n• Sunglasses: 57 unique SKUs / 61 pcs, MY RSP RM 1,949 – RM 6,699.\n• supplier pricing are strictly confidential and excluded from all staff training materials."
+        },
+        {
+          "index": 9,
+          "image": "slides/chanel/slide-09.webp",
+          "notes": "DEC 1–19, 2026 MY FRONTWAVE POS CHANEL TRANSACTIONS (VERIFIED):\n1. 01 Dec | MTG26-001031 | CNLS-5555A-53-1818S8 (Sunglasses) | Qty +1 | Net RM 2,419\n2. 05 Dec | MTG26-001040 | CNLS-3499HA-53-1818 (Optical Frame) | Qty +1 | Net RM 2,509\n3. 08 Dec | MTG26-001049 | CNLS-3408QA-54-C622 (Optical Frame) | Qty +1 | Net RM 2,139\n4. 19 Dec | MTG26-001094 | CNLS-5555A-53-C622T8 (Sunglasses) | Qty +1 | Net RM 2,419\n5. 19 Dec | MTG26-001097 | CNLS-3392A-53-1867 (Exchange Return) | Qty -1 | Net -RM 1,859\n6. 19 Dec | MTG26-001097 | CNLS-3472A-52-1826 (Exchange Purchase) | Qty +1 | Net RM 1,859 (RSP RM 1,949)\nTOTAL: 6 line items, 4 net pcs sold, RM 9,486.00 net invoiced sales (RM, incl. SST where applicable). All 5 sold SKUs from Nov 30 stock are flagged 'DEC SOLD · VERIFY' in the Lookbook."
+        },
+        {
+          "index": 10,
+          "image": "slides/chanel/slide-10.webp",
+          "notes": "OPTICAL FRAMES — PAGE 1/6:\n• CH2213 C226 (Sz 53, EAN 8056262831533) | MTG Nov30 Qty: 1 | MY RSP: RM 2,599 | Photo: exact_ean\n• CH2215 C135 (Sz 54, EAN 8056262831670) | MTG Nov30 Qty: 1 | MY RSP: RM 2,599 | Photo: exact_ean\n• CH2216 C437 (Sz 56, EAN 8056262294727) | MTG Nov30 Qty: 1 | MY RSP: RM 2,549 | Photo: exact_ean\n• CH2216J C395 (Sz 55, EAN 8056262199404) | MTG Nov30 Qty: 1 | MY RSP: RM 2,549 | Photo: exact_ean\n• CH2222 C488 (Sz 54, EAN 8056262416464) | MTG Nov30 Qty: 1 | MY RSP: RM 2,319 | Photo: exact_ean\n• CH2223Q C429 (Sz 52, EAN 8056262502136) | MTG Nov30 Qty: 1 | MY RSP: RM 2,319 | Photo: exact_ean\n• CH2223Q C443 (Sz 52, EAN 8056262502174) | MTG Nov30 Qty: 1 | MY RSP: RM 2,319 | Photo: exact_ean\n• CH2224Q C489 (Sz 56, EAN 8056262502419) | MTG Nov30 Qty: 1 | MY RSP: RM 2,319 | Photo: exact_ean"
+        },
+        {
+          "index": 11,
+          "image": "slides/chanel/slide-11.webp",
+          "notes": "OPTICAL FRAMES — PAGE 2/6:\n• CH2227 C134 (Sz 55, EAN 8056262667866) | MTG Nov30 Qty: 1 | MY RSP: RM 2,319 | Photo: exact_ean\n• CH2228H C125 (Sz 50, EAN 8056262825570) | MTG Nov30 Qty: 1 | MY RSP: RM 2,599 | Photo: exact_ean\n• CH2229 C450 (Sz 55, EAN 8056262911372) | MTG Nov30 Qty: 1 | MY RSP: RM 2,599 | Photo: model_ref\n• CH2230 C429 (Sz 55, EAN 8056262911518) | MTG Nov30 Qty: 1 | MY RSP: RM 2,599 | Photo: model_ref\n• CH3392A 1855 (Sz 53, EAN 8056262900147) | MTG Nov30 Qty: 1 | MY RSP: RM 1,859 | Photo: exact_color\n• CH3408QA C622 (Sz 54, EAN 8056597361453) | MTG Nov30 Qty: 1 [SOLD IN DEC POS — verify live stock] | MY RSP: RM 2,139 | Photo: exact_ean\n• CH3414A 1709 (Sz 54, EAN 8056597689021) | MTG Nov30 Qty: 1 | MY RSP: RM 1,529 | Photo: exact_ean\n• CH3414A C501 (Sz 54, EAN 8056597425834) | MTG Nov30 Qty: 1 | MY RSP: RM 1,529 | Photo: exact_ean"
+        },
+        {
+          "index": 12,
+          "image": "slides/chanel/slide-12.webp",
+          "notes": "OPTICAL FRAMES — PAGE 3/6:\n• CH3432A 1709 (Sz 53, EAN 8056597648738) | MTG Nov30 Qty: 1 | MY RSP: RM 1,529 | Photo: exact_ean\n• CH3432A 1723 (Sz 53, EAN 8056597963930) | MTG Nov30 Qty: 1 | MY RSP: RM 1,529 | Photo: exact_ean\n• CH3432A C534 (Sz 53, EAN 8056262431078) | MTG Nov30 Qty: 1 | MY RSP: RM 1,479 | Photo: exact_ean\n• CH3440HA C622 (Sz 53, EAN 8056597783118) | MTG Nov30 Qty: 1 | MY RSP: RM 2,139 | Photo: exact_ean\n• CH3470U C501 (Sz 54, EAN 8056262003541) | MTG Nov30 Qty: 1 | MY RSP: RM 1,529 | Photo: exact_ean\n• CH3472A 1825 (Sz 52, EAN 8056262576502) | MTG Nov30 Qty: 1 | MY RSP: RM 1,949 | Photo: exact_ean\n• CH3472A 1826 (Sz 52, EAN 8056262576519) | MTG Nov30 Qty: 1 [SOLD IN DEC POS — verify live stock] | MY RSP: RM 1,949 | Photo: exact_ean\n• CH3473A 1826 (Sz 53, EAN 8056262576533) | MTG Nov30 Qty: 1 | MY RSP: RM 1,949 | Photo: exact_ean"
+        },
+        {
+          "index": 13,
+          "image": "slides/chanel/slide-13.webp",
+          "notes": "OPTICAL FRAMES — PAGE 4/6:\n• CH3474A 1758 (Sz 53, EAN 8056262141519) | MTG Nov30 Qty: 1 | MY RSP: RM 2,239 | Photo: exact_color\n• CH3475A C501 (Sz 52, EAN 8056262141632) | MTG Nov30 Qty: 1 | MY RSP: RM 2,239 | Photo: exact_ean\n• CH3477A C622 (Sz 53, EAN 8056262198018) | MTG Nov30 Qty: 1 | MY RSP: RM 3,209 | Photo: exact_ean\n• CH3478A 1790 (Sz 51, EAN 8056262198186) | MTG Nov30 Qty: 1 | MY RSP: RM 3,209 | Photo: exact_ean\n• CH3483A 1798 (Sz 52, EAN 8056262320426) | MTG Nov30 Qty: 1 | MY RSP: RM 2,239 | Photo: exact_ean\n• CH3485QA 1716 (Sz 53, EAN 8056262324455) | MTG Nov30 Qty: 1 | MY RSP: RM 2,959 | Photo: exact_ean\n• CH3489QA C622 (Sz 53, EAN 8056262504109) | MTG Nov30 Qty: 1 | MY RSP: RM 2,229 | Photo: exact_ean\n• CH3492A C622 (Sz 54, EAN 8056262536094) | MTG Nov30 Qty: 1 | MY RSP: RM 6,509 | Photo: exact_ean"
+        },
+        {
+          "index": 14,
+          "image": "slides/chanel/slide-14.webp",
+          "notes": "OPTICAL FRAMES — PAGE 5/6:\n• CH3493A C622 (Sz 52, EAN 8056262536230) | MTG Nov30 Qty: 1 | MY RSP: RM 2,229 | Photo: exact_ean\n• CH3493A C714 (Sz 52, EAN 8056262536223) | MTG Nov30 Qty: 1 | MY RSP: RM 2,229 | Photo: exact_ean\n• CH3498A 1827 (Sz 50, EAN 8056262673881) | MTG Nov30 Qty: 1 | MY RSP: RM 2,129 | Photo: exact_ean\n• CH3498A C622 (Sz 50, EAN 8056262673874) | MTG Nov30 Qty: 1 | MY RSP: RM 2,129 | Photo: exact_ean\n• CH3499HA 1818 (Sz 53, EAN 8056262845479) | MTG Nov30 Qty: 1 [SOLD IN DEC POS — verify live stock] | MY RSP: RM 2,509 | Photo: exact_ean\n• CH3499HA C622 (Sz 53, EAN 8056262845455) | MTG Nov30 Qty: 1 | MY RSP: RM 2,509 | Photo: exact_ean\n• CH3505A 1832 (Sz 54, EAN 8056262843307) | MTG Nov30 Qty: 3 | MY RSP: RM 2,509 | Photo: exact_ean"
+        },
+        {
+          "index": 15,
+          "image": "slides/chanel/slide-15.webp",
+          "notes": "OPTICAL FRAMES — PAGE 6/6:\n• CH3505A C622 (Sz 54, EAN 8056262843284) | MTG Nov30 Qty: 1 | MY RSP: RM 2,509 | Photo: exact_ean\n• CH3508A 1830 (Sz 52, EAN 8056262895818) | MTG Nov30 Qty: 1 | MY RSP: RM 2,039 | Photo: exact_color\n• CH3510A 1656 (Sz 54, EAN 8056262895788) | MTG Nov30 Qty: 1 | MY RSP: RM 1,859 | Photo: model_ref\n• CH3510A 1852 (Sz 54, EAN 8056262895795) | MTG Nov30 Qty: 1 | MY RSP: RM 1,859 | Photo: exact_color\n• CH3511A 1850 (Sz 55, EAN 8056262917077) | MTG Nov30 Qty: 1 | MY RSP: RM 2,129 | Photo: model_ref\n• CH3513A C714 (Sz 53, EAN 8056262917015) | MTG Nov30 Qty: 1 | MY RSP: RM 2,129 | Photo: exact_color\n• CH3514A 1850 (Sz 54, EAN 8056262930106) | MTG Nov30 Qty: 1 | MY RSP: RM 2,129 | Photo: exact_color"
+        },
+        {
+          "index": 16,
+          "image": "slides/chanel/slide-16.webp",
+          "notes": "SUNGLASSES — PAGE 1/8:\n• CH4283 C39513 (Sz 58, EAN 8056262850183) | MTG Nov30 Qty: 1 | MY RSP: RM 2,689 | Photo: exact_ean\n• CH4283 C410S6 (Sz 58, EAN 8056262075722) | MTG Nov30 Qty: 1 | MY RSP: RM 2,959 | Photo: exact_ean\n• CH4285T C395S4 (Sz 61, EAN 8056262083963) | MTG Nov30 Qty: 1 | MY RSP: RM 3,819 | Photo: exact_ean\n• CH4289Q C395S8 (Sz 57, EAN 8056262417737) | MTG Nov30 Qty: 1 | MY RSP: RM 2,739 | Photo: exact_ean\n• CH4294 C3958H (Sz 60, EAN 8056262666418) | MTG Nov30 Qty: 1 | MY RSP: RM 2,689 | Photo: exact_ean\n• CH4298H C395S8 (Sz 58, EAN 8056262825457) | MTG Nov30 Qty: 1 | MY RSP: RM 2,879 | Photo: exact_ean\n• CH4299A 1850S4 (Sz 55, EAN 8056262892961) | MTG Nov30 Qty: 1 | MY RSP: RM 2,599 | Photo: exact_color\n• CH4302 C429/5 (Sz 56, EAN 8056262911600) | MTG Nov30 Qty: 1 | MY RSP: RM 2,689 | Photo: exact_ean"
+        },
+        {
+          "index": 17,
+          "image": "slides/chanel/slide-17.webp",
+          "notes": "SUNGLASSES — PAGE 2/8:\n• CH4302 C450S4 (Sz 56, EAN 8056262911587) | MTG Nov30 Qty: 1 | MY RSP: RM 2,689 | Photo: exact_ean\n• CH4303 C450S4 (Sz 60, EAN 8056262911525) | MTG Nov30 Qty: 1 | MY RSP: RM 2,689 | Photo: exact_ean\n• CH4303 C450S7 (Sz 60, EAN 8056262911556) | MTG Nov30 Qty: 1 | MY RSP: RM 2,689 | Photo: exact_ean\n• CH5414A 152063 (Sz 54, EAN 8056262900451) | MTG Nov30 Qty: 1 | MY RSP: RM 1,949 | Photo: exact_color\n• CH5414A 1763S6 (Sz 54, EAN 8056262304761) | MTG Nov30 Qty: 1 | MY RSP: RM 2,039 | Photo: exact_ean\n• CH5414A C534/3 (Sz 54, EAN 8056597111874) | MTG Nov30 Qty: 1 | MY RSP: RM 2,039 | Photo: exact_ean\n• CH5416A 185280 (Sz 57, EAN 8056262900550) | MTG Nov30 Qty: 1 | MY RSP: RM 1,949 | Photo: exact_color"
+        },
+        {
+          "index": 18,
+          "image": "slides/chanel/slide-18.webp",
+          "notes": "SUNGLASSES — PAGE 3/8:\n• CH5422BA C501T8 (Sz 53, EAN 8056597150866) | MTG Nov30 Qty: 1 | MY RSP: RM 2,749 | Photo: exact_ean\n• CH5480HA C622S6 (Sz 52, EAN 8056597784207) | MTG Nov30 Qty: 1 | MY RSP: RM 2,289 | Photo: exact_ean\n• CH5482HA 1255S4 (Sz 54, EAN 8056597784863) | MTG Nov30 Qty: 1 | MY RSP: RM 2,239 | Photo: exact_ean\n• CH5487A C622S8 (Sz 55, EAN 8056597805308) | MTG Nov30 Qty: 1 | MY RSP: RM 5,469 | Photo: exact_ean\n• CH5488A C622T8 (Sz 52, EAN 8056597805384) | MTG Nov30 Qty: 1 | MY RSP: RM 5,469 | Photo: exact_ean\n• CH5489A C503S2 (Sz 51, EAN 8056597805407) | MTG Nov30 Qty: 1 | MY RSP: RM 5,269 | Photo: model_ref\n• CH5493A 1821/2 (Sz 55, EAN 8056262548288) | MTG Nov30 Qty: 1 | MY RSP: RM 1,949 | Photo: exact_ean"
+        },
+        {
+          "index": 19,
+          "image": "slides/chanel/slide-19.webp",
+          "notes": "SUNGLASSES — PAGE 4/8:\n• CH5505A C622M3 (Sz 54, EAN 8056597883641) | MTG Nov30 Qty: 1 | MY RSP: RM 2,089 | Photo: exact_ean\n• CH5515A C62248 (Sz 54, EAN 8056597953375) | MTG Nov30 Qty: 1 | MY RSP: RM 2,809 | Photo: exact_ean\n• CH5518A C622S6 (Sz 54, EAN 8056262007594) | MTG Nov30 Qty: 1 | MY RSP: RM 4,329 | Photo: exact_ean\n• CH5525A 1656T8 (Sz 52, EAN 8056262075081) | MTG Nov30 Qty: 1 | MY RSP: RM 2,539 | Photo: exact_ean\n• CH5531A C62284 (Sz 53, EAN 8056262305287) | MTG Nov30 Qty: 1 | MY RSP: RM 4,079 | Photo: exact_ean\n• CH5533A 1792S1 (Sz 54, EAN 8056262198612) | MTG Nov30 Qty: 1 | MY RSP: RM 3,309 | Photo: exact_ean\n• CH5533A C622S9 (Sz 54, EAN 8056262198605) | MTG Nov30 Qty: 1 | MY RSP: RM 3,509 | Photo: exact_ean"
+        },
+        {
+          "index": 20,
+          "image": "slides/chanel/slide-20.webp",
+          "notes": "SUNGLASSES — PAGE 5/8:\n• CH5535QA C622S1 (Sz 54, EAN 8056262320297) | MTG Nov30 Qty: 1 | MY RSP: RM 4,079 | Photo: exact_ean\n• CH5536QA 125513 (Sz 52, EAN 8056262320396) | MTG Nov30 Qty: 1 | MY RSP: RM 4,079 | Photo: exact_ean\n• CH5536QA C714S9 (Sz 52, EAN 8056262320402) | MTG Nov30 Qty: 1 | MY RSP: RM 4,279 | Photo: exact_ean\n• CH5538QA 1716S6 (Sz 54, EAN 8056262320228) | MTG Nov30 Qty: 1 | MY RSP: RM 3,059 | Photo: exact_ean\n• CH5538QA C622S8 (Sz 54, EAN 8056262320242) | MTG Nov30 Qty: 2 | MY RSP: RM 3,259 | Photo: exact_ean\n• CH5540A C622S8 (Sz 54, EAN 8056262318447) | MTG Nov30 Qty: 1 | MY RSP: RM 2,849 | Photo: exact_ean\n• CH5543A C714S5 (Sz 54, EAN 8056262419083) | MTG Nov30 Qty: 1 | MY RSP: RM 4,409 | Photo: exact_ean"
+        },
+        {
+          "index": 21,
+          "image": "slides/chanel/slide-21.webp",
+          "notes": "SUNGLASSES — PAGE 6/8:\n• CH5544A C622S8 (Sz 53, EAN 8056262419236) | MTG Nov30 Qty: 1 | MY RSP: RM 3,669 | Photo: exact_ean\n• CH5545A C622S6 (Sz 54, EAN 8056262419656) | MTG Nov30 Qty: 1 | MY RSP: RM 4,409 | Photo: exact_ean\n• CH5546QA 1792S6 (Sz 57, EAN 8056262502945) | MTG Nov30 Qty: 1 | MY RSP: RM 2,319 | Photo: exact_ean\n• CH5546QA C622T8 (Sz 57, EAN 8056262502938) | MTG Nov30 Qty: 1 | MY RSP: RM 2,509 | Photo: exact_ean\n• CH5553A C622S8 (Sz 54, EAN 8056262529331) | MTG Nov30 Qty: 1 | MY RSP: RM 6,699 | Photo: exact_ean\n• CH5554A 1818S6 (Sz 55, EAN 8056262529553) | MTG Nov30 Qty: 1 | MY RSP: RM 2,229 | Photo: exact_ean\n• CH5555A 1818S8 (Sz 53, EAN 8056262530085) | MTG Nov30 Qty: 1 [SOLD IN DEC POS — verify live stock] | MY RSP: RM 2,419 | Photo: exact_ean"
+        },
+        {
+          "index": 22,
+          "image": "slides/chanel/slide-22.webp",
+          "notes": "SUNGLASSES — PAGE 7/8:\n• CH5555A C622T8 (Sz 53, EAN 8056262530108) | MTG Nov30 Qty: 1 [SOLD IN DEC POS — verify live stock] | MY RSP: RM 2,419 | Photo: exact_ean\n• CH5557A 1802S6 (Sz 54, EAN 8056262670477) | MTG Nov30 Qty: 1 | MY RSP: RM 2,229 | Photo: exact_ean\n• CH5558 C622S6 (Sz 55, EAN 8056262730591) | MTG Nov30 Qty: 1 | MY RSP: RM 2,689 | Photo: exact_ean\n• CH5559A 1828S6 (Sz 56, EAN 8056262671085) | MTG Nov30 Qty: 1 | MY RSP: RM 3,159 | Photo: exact_ean\n• CH5559A C622S4 (Sz 56, EAN 8056262671092) | MTG Nov30 Qty: 1 | MY RSP: RM 3,159 | Photo: exact_ean\n• CH5562BA C501S6 (Sz 53, EAN 8056262821800) | MTG Nov30 Qty: 1 | MY RSP: RM 2,409 | Photo: exact_ean\n• CH5564BA C501S8 (Sz 55, EAN 8056262822203) | MTG Nov30 Qty: 4 | MY RSP: RM 2,419 | Photo: exact_ean"
+        },
+        {
+          "index": 23,
+          "image": "slides/chanel/slide-23.webp",
+          "notes": "SUNGLASSES — PAGE 8/8:\n• CH5565A 183013 (Sz 54, EAN 8056262823392) | MTG Nov30 Qty: 1 | MY RSP: RM 2,599 | Photo: exact_ean\n• CH5565A C622S8 (Sz 54, EAN 8056262823422) | MTG Nov30 Qty: 1 | MY RSP: RM 2,789 | Photo: exact_ean\n• CH5569A 185280 (Sz 55, EAN 8056262893401) | MTG Nov30 Qty: 1 | MY RSP: RM 1,949 | Photo: exact_color\n• CH5570A 1846S4 (Sz 49, EAN 8056262912065) | MTG Nov30 Qty: 1 | MY RSP: RM 2,229 | Photo: exact_color\n• CH5570A 1850S4 (Sz 49, EAN 8056262912034) | MTG Nov30 Qty: 1 | MY RSP: RM 2,229 | Photo: exact_ean\n• CH5571A C714S9 (Sz 54, EAN 8056262913215) | MTG Nov30 Qty: 1 | MY RSP: RM 2,419 | Photo: exact_color\n• CH6058 165651 (Sz 53, EAN 8056262068472) | MTG Nov30 Qty: 1 | MY RSP: RM 2,239 | Photo: exact_ean"
+        },
+        {
+          "index": 24,
+          "image": "slides/chanel/slide-24.webp",
+          "notes": "ROLEPLAY LAB FACILITATOR GUIDE:\n• Pair staff into Consultant + Client roles. Open each Challenge slide, pause 30 seconds for the staff member to answer aloud, then click 'REVEAL WINNING LINE →' to show the model response."
+        },
+        {
+          "index": 25,
+          "image": "slides/chanel/slide-25.webp",
+          "notes": "CHALLENGE 01 PROMPT: Client questions the RM 2,500+ price tag on a Chanel acetate frame vs. standard RM 1,000–1,200 designer frames. Wait for staff to respond before clicking Reveal."
+        },
+        {
+          "index": 26,
+          "image": "slides/chanel/slide-26.webp",
+          "notes": "VERBATIM WINNING SCRIPT — CHALLENGE 01 (SPEAKER NOTES):\n“That’s a very fair question — hold this for a moment and open the temples slowly. Unlike mass-licensed frames, every Chanel piece is made in Italy with hand-finished cellulose acetate and genuine Maison codes — the same leather-woven chain or glass pearls you see on a RM 40,000 Chanel handbag. Better yet, unlike a bag you carry on weekends, your eyewear frames your face 365 days a year — making Chanel Eyewear the most-worn piece of Chanel in your wardrobe.”"
+        },
+        {
+          "index": 27,
+          "image": "slides/chanel/slide-27.webp",
+          "notes": "CHALLENGE 02 PROMPT: Show this zoomed-in temple of CH5536QA (in stock at MTG, RM 4,279). Ask staff to decode both 'Q' and 'A' AND spot the bonus lens marking inside the temple."
+        },
+        {
+          "index": 28,
+          "image": "slides/chanel/slide-28.webp",
+          "notes": "VERBATIM WINNING SCRIPT — CHALLENGE 02 (SPEAKER NOTES):\n“This is the CH5536QA. The ‘Q’ tells us it carries Chanel’s iconic Quilted leather-and-chain motif — real leather hand-woven through gold links right at the temple. The ‘A’ means it’s specifically engineered in Asian Low-Bridge Fit so it rests effortlessly on your nose bridge without touching your cheeks when you smile. And look inside the temple: it’s Polarized, which eliminates harsh midday road glare across KL.”"
+        },
+        {
+          "index": 29,
+          "image": "slides/chanel/slide-29.webp",
+          "notes": "CHALLENGE 03 PROMPT: A VIP client in Singapore (SCW Causeway Point) asks for an inter-store transfer of Chanel Eyewear. What is the exact group stock fact and VIP concierge response?"
+        },
+        {
+          "index": 30,
+          "image": "slides/chanel/slide-30.webp",
+          "notes": "VERBATIM WINNING SCRIPT — CHALLENGE 03 (SPEAKER NOTES):\n“Chanel Eyewear is exclusively authorized at our Malaysia flagship boutique in The Gardens Mall, Kuala Lumpur (MTG), where we curate 103 styles — we don’t carry Chanel across our 7 Singapore stores. If you’re visiting KL, I can personally connect you with our MTG specialist to reserve your preferred models for a private viewing. And while you’re here at Causeway Point today, let me show you two quiet-luxury Italian houses we carry right here in Singapore.”\nNOTE: Never promise cross-border SG↔MY Chanel stock transfers without HQ authorization, and never cite VivoCity (SVC) as an open SG store (SVC is permanently closed)."
+        },
+        {
+          "index": 31,
+          "image": "slides/chanel/slide-31.webp",
+          "notes": "CLOSING RITUAL & CERTIFICATION QUIZ (SPEAKER NOTES):\n• 01 Two-Hand Presentation: Always present Chanel frames on a clean dark presentation tray with both hands, wiping fingerprints beforehand. Luxury starts before the frame touches the client's face.\n• 02 One Maison Code: Never overwhelm the client with a technical lecture. Highlight ONE unmistakable detail (e.g., hand-threaded lambskin chain, glass pearl endpiece, or Asian Low-Bridge comfort) and let the mirror do the work.\n• 03 Precision Lens Pairing: Protect the Chanel aesthetic with ultra-thin high-index anti-reflective optical lenses or bespoke prescription sun tints.\n• Certification Quiz: Complete the 12-question Better Vision Chanel Eyewear Certification Quiz (pass mark: 10/12)."
+        }
+      ],
+      "videos": [
+        "chanel_video_1.mp4"
+      ],
+      "pass_mark": 10,
+      "quiz": [
+        {
+          "section": "Maison Heritage",
+          "q": "In what year did Gabrielle 'Coco' Chanel found the House in Paris, and in what year did CHANEL launch its eyewear collection with Luxottica (now EssilorLuxottica)?",
+          "options": [
+            "Founded 1925 in Milan; Eyewear launched 2005",
+            "Founded 1910 in Paris; Eyewear launched 1999",
+            "Founded 1905 in Lyon; Eyewear launched 1990",
+            "Founded 1932 in Paris; Eyewear launched 2010"
+          ],
+          "answer": 1,
+          "why": "Gabrielle 'Coco' Chanel opened her first Paris boutique at 21 Rue Cambon in 1910 (expanding to 31 Rue Cambon in 1918), and CHANEL debuted its luxury eyewear line in 1999 through its exclusive Italian manufacturing partnership with EssilorLuxottica."
+        },
+        {
+          "section": "Manufacturing & Craftsmanship",
+          "q": "Where is every authentic CHANEL Eyewear frame stocked at Better Vision manufactured, as stamped on the inner temple?",
+          "options": [
+            "Made in France",
+            "Made in Japan",
+            "Made in Italy",
+            "Made in Switzerland"
+          ],
+          "answer": 2,
+          "why": "All authentic CHANEL Eyewear frames and sunglasses are crafted in Italy by EssilorLuxottica and clearly stamped 'MADE IN ITALY' on the inner temple."
+        },
+        {
+          "section": "Group Stock & Distribution",
+          "q": "Which Better Vision store(s) across Singapore and Malaysia carry CHANEL Eyewear as of December 2026?",
+          "options": [
+            "All 7 open Singapore stores and all Malaysia stores",
+            "Exclusively MTG (The Gardens Mall, Kuala Lumpur) — 0 SKUs in Singapore",
+            "SCW (Causeway Point) in Singapore and M1U (1 Utama) in Malaysia",
+            "MTG (The Gardens Mall) and SVC (VivoCity)"
+          ],
+          "answer": 1,
+          "why": "CHANEL Eyewear is strictly Malaysia-exclusive within Better Vision Group, stocked 100% at MTG (The Gardens Mall, KL). Singapore holds 0 SKUs across all 7 open SG stores (SCW, SNP, SNS, STM, SPP, SWG, SWP; note SVC VivoCity is permanently closed)."
+        },
+        {
+          "section": "Inventory Mastery",
+          "q": "How many unique CHANEL Eyewear SKUs and total pieces were in MTG's verified 30 Nov 2026 stock balance?",
+          "options": [
+            "65 unique SKUs / 70 pcs",
+            "103 unique SKUs / 109 pcs (46 Optical / 48 pcs; 57 Sunglasses / 61 pcs)",
+            "140 unique SKUs / 155 pcs",
+            "48 unique SKUs / 61 pcs"
+          ],
+          "answer": 1,
+          "why": "MTG held 103 unique SKUs (80 distinct models) totaling 109 pieces as of 30 Nov 2026: 46 Optical Frame SKUs (48 pcs) and 57 Sunglasses SKUs (61 pcs)."
+        },
+        {
+          "section": "Model Code Decoder",
+          "q": "A client picks up CH5536QA at MTG. What do the letters 'Q' and 'A' in the model code tell you?",
+          "options": [
+            "Q = Quartz lens; A = Acetate only",
+            "Q = Quilted / leather-woven chain motif; A = Asian / Low-Bridge Fit",
+            "Q = Quick-release hinge; A = Anti-blue-light coating",
+            "Q = Quadrant shield; A = Aviator silhouette"
+          ],
+          "answer": 1,
+          "why": "'Q' denotes Chanel's Quilted matelassé or lambskin-interlaced chain temple inspired by the 1955 2.55 handbag, while 'A' denotes Asian / Alternate Low-Bridge Fit with taller nose pads for elevated cheek clearance and comfort."
+        },
+        {
+          "section": "Model Code Decoder",
+          "q": "What signature Maison embellishment is indicated by the letter 'H' in models like CH5480HA and CH3499HA?",
+          "options": [
+            "Hand-hammered titanium",
+            "Luminous glass pearl ('Perle') detailing",
+            "Havana tortoiseshell acetate only",
+            "Hingeless wrap construction"
+          ],
+          "answer": 1,
+          "why": "'H' designates Chanel's iconic Glass Pearl ('Perle') embellishment — echoing Coco Chanel's signature pearl necklaces, individually bezel-set so they sit smoothly without snagging hair or scarves."
+        },
+        {
+          "section": "Pricing Architecture",
+          "q": "What is the verified Malaysia Retail Selling Price (MY RSP) range across Better Vision MTG's 103 CHANEL Eyewear SKUs?",
+          "options": [
+            "RM 899 – RM 2,999",
+            "RM 1,479 – RM 6,699",
+            "RM 2,200 – RM 8,500",
+            "RM 1,100 – RM 4,200"
+          ],
+          "answer": 1,
+          "why": "MTG's CHANEL Eyewear RSP spans RM 1,479 to RM 6,699 (Optical Frames: RM 1,479–RM 6,509; Sunglasses: RM 1,949–RM 6,699), anchored at the top by collector chain editions CH5553A (RM 6,699) and CH3492A (RM 6,509)."
+        },
+        {
+          "section": "Commercial Pulse",
+          "q": "Based on Dec 1–19, 2026 MY Frontwave POS data, what was MTG's verified CHANEL Eyewear sales performance?",
+          "options": [
+            "0 pcs sold in December",
+            "4 net pcs sold totaling RM 9,486 net (5 sold + 1 exchange return)",
+            "18 net pcs sold totaling RM 42,000 net",
+            "10 net pcs sold across MTG and M1U"
+          ],
+          "answer": 1,
+          "why": "Between 1 and 19 Dec 2026, MTG recorded 6 CHANEL POS line items: 5 units sold and 1 exchange return (invoice MTG26-001097), netting 4 pcs and RM 9,486.00 invoiced sales. All 5 sold SKUs are flagged 'DEC SOLD · VERIFY' in the Lookbook."
+        },
+        {
+          "section": "Objection Handling",
+          "q": "A client asks: 'Why is this CHANEL acetate frame RM 2,500+ when other designer frames priced at half as much?' What is the strongest luxury response?",
+          "options": [
+            "Offer an immediate unauthorized discount to match the cheaper brand",
+            "Explain supplier pricing and supplier margins",
+            "Hand over the frame to let them feel the Italian weight, highlight one couture code (CC, chain, or pearl), and reframe value per wear across 365 days",
+            "Tell them CHANEL is expensive purely because of the logo"
+          ],
+          "answer": 2,
+          "why": "Never discount luxury reflexively or discuss supplier pricing. Shift from raw material cost to wearable haute couture: let the client feel the Italian craftsmanship, point to one unmistakable Maison code, and reframe 365-day daily wear value."
+        },
+        {
+          "section": "Cross-Border VIP Protocol",
+          "q": "A client visits Better Vision Causeway Point (SCW) in Singapore asking to try CHANEL Eyewear or transfer a frame from another SG outlet. How should you respond?",
+          "options": [
+            "Tell them to visit VivoCity (SVC) instead",
+            "Promise to transfer a piece from another Singapore store tomorrow",
+            "Transparently share that CHANEL is MY-exclusive at MTG (The Gardens Mall, KL) with 103 SKUs, offer a VIP KL viewing introduction, and curate available SG luxury houses in-store today",
+            "Advise them to buy online from an unauthorized marketplace"
+          ],
+          "answer": 2,
+          "why": "Singapore carries 0 CHANEL SKUs (and SVC VivoCity is permanently closed). Be transparent, protect Maison exclusivity, offer a warm VIP appointment handoff to MTG Kuala Lumpur, and present available Singapore luxury collections on the spot."
+        },
+        {
+          "section": "Tactile Floor Standard",
+          "q": "In the 3-Step CHANEL Closing Ritual, what should you do immediately after highlighting ONE Maison code (such as the lambskin chain or glass pearl detail)?",
+          "options": [
+            "Recite all 103 SKUs in stock to show product knowledge",
+            "Pause and let the mirror and tactile feel do the work, then pair precision high-index AR or Rx sun lenses",
+            "Quote the supplier pricing to prove authenticity",
+            "Ask the client if they prefer a cheaper house brand"
+          ],
+          "answer": 1,
+          "why": "Quiet luxury never lectures. Present with two hands on a clean tray, share ONE unmistakable Maison code, pause so the client connects with their reflection, and complete the look with precision high-index AR or prescription sun lenses."
+        },
+        {
+          "section": "Product Verification & Guardrails",
+          "q": "Why are 5 SKUs in the MTG Lookbook labeled 'Model ref · verify col XXX', and what must staff do before promising a colourway to a remote VIP?",
+          "options": [
+            "Those 5 frames are discontinued and cannot be sold",
+            "The image shows the verified exact CHANEL model in a reference colourway, so staff must physically verify the exact colour code on the inner temple at MTG before confirming",
+            "They are Singapore-only stock items",
+            "The colour code is optional on CHANEL frames"
+          ],
+          "answer": 1,
+          "why": "Whenever an exact colourway studio photo isn't publicly published, Better Vision uses only the verified exact model photo clearly marked 'Model ref · verify col XXX' — never a wrong model or fabricated colour name. Always check the physical frame's temple code at MTG."
+        }
+      ]
+    }
+  ]
+}
